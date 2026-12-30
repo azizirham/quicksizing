@@ -13,7 +13,7 @@
 <a href="#condenser"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="9" rx="4.5"/><path d="M6 9.5h12M12 14v3M12 20v1"/></svg>Condenser</a>
 <a href="#heat-exchanger"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 1v5l-4 3 8 6-4 3v5"/></svg>Heat exchanger</a>
 <a href="#pump"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 4 21 12 8 20"/></svg>Pump</a>
-<a href="#knock-out-drum"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="5"/><path d="M7 15h10M2 10h5M12 2V0"/></svg>Knock-out drum</a>
+<a href="#knock-out-drum"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="5"/><path d="M7 15h10M2 10h5M12 2V0"/></svg>KO / reflux drum</a>
 <a href="#distillation"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="1.5" width="8" height="21" rx="4"/><path d="M8 7h5M11 10.5h5M8 14h5M11 17.5h5M2 12h6"/></svg>Distillation column</a>
 <a href="#storage-tank"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v12h18V9L12 4zM3 9h18M3 14h18"/></svg>Storage tank</a>
 <h2>Reference</h2>
@@ -27,7 +27,7 @@
 <p class="mute" style="margin-top:12px">Enter the gas, the inlet and the outlet pressure you want, then run. You get the compressor type, the compression ratio, the compressibility factor and the power.</p>
 <form id="form">
 <fieldset><legend>Start from</legend><div>
-<label hidden>Equipment<select id="cun"><option value="compressor">Compressor</option><option value="gas-cooler">Gas cooler</option><option value="condenser">Condenser</option><option value="heat-exchanger">Heat exchanger</option><option value="pump">Pump</option><option value="knock-out-drum">Knock-out drum</option><option value="distillation">Distillation column</option><option value="storage-tank">Storage tank</option></select></label>
+<label hidden>Equipment<select id="cun"><option value="compressor">Compressor</option><option value="gas-cooler">Gas cooler</option><option value="condenser">Condenser</option><option value="heat-exchanger">Heat exchanger</option><option value="pump">Pump</option><option value="knock-out-drum">Knock-out / reflux drum</option><option value="distillation">Distillation column</option><option value="storage-tank">Storage tank</option></select></label>
 <label><span class="vh">Start from</span><select id="cex"></select></label></div></fieldset>
 <fieldset><legend>Components</legend>
 <div class="f"><div class="pick"><label for="cad">Search the Yaws bank</label><input id="cad" type="search" role="combobox" aria-expanded="false" aria-controls="cadl" aria-autocomplete="list" autocomplete="off" spellcheck="false" placeholder="Name or formula"><ul id="cadl" class="opts" role="listbox" aria-label="Compounds found" hidden></ul></div>
@@ -118,7 +118,7 @@
 <p id="kfrom" class="mute" style="margin-top:10px" hidden></p>
 <form id="kform">
 <fieldset><legend>Start from</legend><div>
-<label hidden>Equipment<select id="kun"><option value="compressor">Compressor</option><option value="gas-cooler" selected>Gas cooler</option><option value="condenser">Condenser</option><option value="heat-exchanger">Heat exchanger</option><option value="pump">Pump</option><option value="knock-out-drum">Knock-out drum</option><option value="distillation">Distillation column</option><option value="storage-tank">Storage tank</option></select></label>
+<label hidden>Equipment<select id="kun"><option value="compressor">Compressor</option><option value="gas-cooler" selected>Gas cooler</option><option value="condenser">Condenser</option><option value="heat-exchanger">Heat exchanger</option><option value="pump">Pump</option><option value="knock-out-drum">Knock-out / reflux drum</option><option value="distillation">Distillation column</option><option value="storage-tank">Storage tank</option></select></label>
 <label><span class="vh">Start from</span><select id="kxs"></select></label></div></fieldset>
 <fieldset><legend>Components</legend>
 <div class="f"><div class="pick"><label for="kad">Search the Yaws bank</label><input id="kad" type="search" role="combobox" aria-expanded="false" aria-controls="kadl" aria-autocomplete="list" autocomplete="off" spellcheck="false" placeholder="Name or formula"><ul id="kadl" class="opts" role="listbox" aria-label="Compounds found" hidden></ul></div>
@@ -184,7 +184,7 @@
 <p class="mute" style="margin-top:12px">Enter the vapour, its pressure and temperatures, and run. The page finds the dew point and what condenses, then picks a shell-and-tube condenser with the vapour in the shell and cooling water in the tubes.</p>
 <form id="qform">
 <fieldset><legend>Start from</legend><div>
-<label hidden>Equipment<select id="qun"><option value="compressor">Compressor</option><option value="gas-cooler">Gas cooler</option><option value="condenser" selected>Condenser</option><option value="heat-exchanger">Heat exchanger</option><option value="pump">Pump</option><option value="knock-out-drum">Knock-out drum</option><option value="distillation">Distillation column</option><option value="storage-tank">Storage tank</option></select></label>
+<label hidden>Equipment<select id="qun"><option value="compressor">Compressor</option><option value="gas-cooler">Gas cooler</option><option value="condenser" selected>Condenser</option><option value="heat-exchanger">Heat exchanger</option><option value="pump">Pump</option><option value="knock-out-drum">Knock-out / reflux drum</option><option value="distillation">Distillation column</option><option value="storage-tank">Storage tank</option></select></label>
 <label><span class="vh">Start from</span><select id="qxs"></select></label></div></fieldset>
 <fieldset><legend>Components in the vapour</legend>
 <div class="f"><div class="pick"><label for="qad">Search the Yaws bank</label><input id="qad" type="search" role="combobox" aria-expanded="false" aria-controls="qadl" aria-autocomplete="list" autocomplete="off" spellcheck="false" placeholder="Name or formula"><ul id="qadl" class="opts" role="listbox" aria-label="Compounds found" hidden></ul></div>
@@ -226,7 +226,7 @@
 <p id="qcap"></p><div class="big" id="qA"></div><p id="qwhy" style="margin-top:12px"></p><dl class="k" id="qkey"></dl>
 <svg id="qpic" role="img" aria-label="Temperature of the vapour and of the cooling water against the share of heat removed"></svg>
 <h2 id="qhead" style="font-size:22px;margin:18px 0 6px"></h2><table id="qchecks" class="chk"></table></div>
-<ul id="qmsg" class="msg"></ul><div class="row" id="qact"><button type="button" id="qcopy">Copy results</button></div></div></div>
+<ul id="qmsg" class="msg"></ul><div class="row" id="qact"><button type="button" id="qdrum">Size the drum after it</button><button type="button" id="qcopy">Copy results</button></div></div></div>
 <div id="qdetail">
 <section data-tab="results" class="w"><h2>Standard sizes that pass</h2><p class="mute" id="qoptp" style="margin:10px 0 18px"></p><div class="scroll"><table class="n" id="qopt"></table></div></section>
 <section data-tab="results" class="w"><h2>What condenses</h2><p class="mute" style="margin:10px 0 18px">Total for all condensers, in kg/h. Carry these two outlets into your mass balance.</p><div class="scroll"><table class="n" id="qmb"></table></div></section>
@@ -244,7 +244,7 @@
 <p class="mute" style="margin-top:12px">Cool or heat any stream from the bank. Enter it, choose the other fluid and run. The page finds what boils or condenses, chooses the type of exchanger and sizes it by Kern's method.</p>
 <form id="hform">
 <fieldset><legend>Start from</legend><div>
-<label hidden>Equipment<select id="hun"><option value="compressor">Compressor</option><option value="gas-cooler">Gas cooler</option><option value="condenser">Condenser</option><option value="heat-exchanger" selected>Heat exchanger</option><option value="pump">Pump</option><option value="knock-out-drum">Knock-out drum</option><option value="distillation">Distillation column</option><option value="storage-tank">Storage tank</option></select></label>
+<label hidden>Equipment<select id="hun"><option value="compressor">Compressor</option><option value="gas-cooler">Gas cooler</option><option value="condenser">Condenser</option><option value="heat-exchanger" selected>Heat exchanger</option><option value="pump">Pump</option><option value="knock-out-drum">Knock-out / reflux drum</option><option value="distillation">Distillation column</option><option value="storage-tank">Storage tank</option></select></label>
 <label><span class="vh">Start from</span><select id="hxs"></select></label></div></fieldset>
 <fieldset><legend>Duty</legend><div class="f">
 <label>What it does<select id="hdu"><option value="cool">Cooler</option><option value="heat">Heater</option></select></label></div></fieldset>
@@ -328,7 +328,7 @@
 <p class="mute" style="margin-top:12px">Enter the liquid, the pressure and height at each end and the pipe between them, then run. You get the pump type, the head, the pipe size, the power, the motor and the NPSH check.</p>
 <form id="uform">
 <fieldset><legend>Start from</legend><div>
-<label hidden>Equipment<select id="uun"><option value="compressor">Compressor</option><option value="gas-cooler">Gas cooler</option><option value="condenser">Condenser</option><option value="heat-exchanger">Heat exchanger</option><option value="pump" selected>Pump</option><option value="knock-out-drum">Knock-out drum</option><option value="distillation">Distillation column</option><option value="storage-tank">Storage tank</option></select></label>
+<label hidden>Equipment<select id="uun"><option value="compressor">Compressor</option><option value="gas-cooler">Gas cooler</option><option value="condenser">Condenser</option><option value="heat-exchanger">Heat exchanger</option><option value="pump" selected>Pump</option><option value="knock-out-drum">Knock-out / reflux drum</option><option value="distillation">Distillation column</option><option value="storage-tank">Storage tank</option></select></label>
 <label><span class="vh">Start from</span><select id="uxs"></select></label></div></fieldset>
 <fieldset><legend>Components</legend>
 <div class="f"><div class="pick"><label for="uad">Search the Yaws bank</label><input id="uad" type="search" role="combobox" aria-expanded="false" aria-controls="uadl" aria-autocomplete="list" autocomplete="off" spellcheck="false" placeholder="Name or formula"><ul id="uadl" class="opts" role="listbox" aria-label="Compounds found" hidden></ul></div>
@@ -442,7 +442,7 @@
 <p id="jcap"></p><div class="big" id="jB"></div><p id="jwhy" style="margin-top:12px"></p><dl class="k" id="jkey"></dl>
 <svg id="jpic" role="img" aria-label="Sketch of the column with its feed, trays, condenser and reboiler"></svg>
 <h2 id="jch" style="font-size:22px;margin:18px 0 6px"></h2><table id="jchecks" class="chk"></table></div>
-<ul id="jmsg" class="msg"></ul><div class="row" id="jact"><button type="button" id="jcopy">Copy results</button></div></div></div>
+<ul id="jmsg" class="msg"></ul><div class="row" id="jact"><button type="button" id="jdrum">Size the reflux drum</button><button type="button" id="jcopy">Copy results</button></div></div></div>
 <div id="jdetail">
 <section data-tab="results" class="w"><h2>Where the feed goes</h2><p class="mute" id="jspn" style="margin:10px 0 18px"></p><div class="scroll"><table class="n" id="jsplit"></table></div></section>
 <section data-tab="results" class="w"><h2>What the reflux does</h2><p class="mute" style="margin:10px 0 18px">More reflux needs fewer trays, but a wider column and more steam. The cheapest column is usually between 1,2 and 1,5 times the minimum (Sinnott). Choose one to load it.</p><div class="scroll"><table class="n" id="jopt"></table></div><svg id="jgr" role="img" aria-label="Number of ideal stages against the reflux ratio"></svg></section>
@@ -460,12 +460,12 @@
 <main id="v-knock-out-drum" hidden>
 <div class="top">
 <div class="in">
-<h1>Knock-out drum simulation</h1>
-<p class="mute" style="margin-top:12px">Enter everything that flows into the drum, then its pressure and temperature, and run. The page splits the feed into gas and liquid and sizes a vertical drum without a demister pad.</p>
+<h1>Knock-out and reflux drum simulation</h1>
+<p class="mute" style="margin-top:12px">Enter everything that flows into the drum, then its pressure and temperature, and run. The page splits the feed into gas and liquid and sizes a vertical or a horizontal drum, without a demister pad. It also sizes a reflux drum (accumulator) that holds the liquid under a condenser.</p>
 <form id="bform">
 <fieldset><legend>Start from</legend><div>
-<label hidden>Equipment<select id="bun"><option value="compressor">Compressor</option><option value="gas-cooler">Gas cooler</option><option value="condenser">Condenser</option><option value="heat-exchanger">Heat exchanger</option><option value="pump">Pump</option><option value="knock-out-drum" selected>Knock-out drum</option><option value="distillation">Distillation column</option><option value="storage-tank">Storage tank</option></select></label>
-<label><span class="vh">Start from</span><select id="bxs"></select></label></div></fieldset>
+<label hidden>Equipment<select id="bun"><option value="compressor">Compressor</option><option value="gas-cooler">Gas cooler</option><option value="condenser">Condenser</option><option value="heat-exchanger">Heat exchanger</option><option value="pump">Pump</option><option value="knock-out-drum" selected>Knock-out / reflux drum</option><option value="distillation">Distillation column</option><option value="storage-tank">Storage tank</option></select></label>
+<label><span class="vh">Start from</span><select id="bxs"></select></label></div><p id="bfrom" class="mute" style="margin-top:10px" hidden></p></fieldset>
 <fieldset><legend>Components in the feed</legend>
 <div class="f"><div class="pick"><label for="bad">Search the Yaws bank</label><input id="bad" type="search" role="combobox" aria-expanded="false" aria-controls="badl" aria-autocomplete="list" autocomplete="off" spellcheck="false" placeholder="Name or formula"><ul id="badl" class="opts" role="listbox" aria-label="Compounds found" hidden></ul></div>
 <label>Flow in<select id="bba"><option value="kg">kg/h</option><option value="kmol">kmol/h</option><option value="pct">mole %</option></select></label></div>
@@ -479,6 +479,8 @@
 <label>Liquid in the feed<select id="bsp"><option value="auto">Work it out</option><option value="own">My own amounts</option></select></label></div>
 <div class="f" id="bow" style="margin-top:12px" hidden></div><div id="bmv"></div></fieldset>
 <fieldset><legend>Drum</legend><div class="f">
+<label style="grid-column:1/-1">What it does<select id="bse"><option value="ko">Knock-out drum: takes liquid out of a gas</option><option value="ac">Reflux drum (accumulator): holds condensed liquid</option></select></label>
+<label style="grid-column:1/-1">Position<select id="bor"><option value="auto">Choose for me</option><option value="v">Vertical</option><option value="h">Horizontal</option></select></label>
 <label>Liquid holding time, min<input id="bt" type="text" data-n inputmode="decimal" autocomplete="off" data-min="0"></label>
 <label>Inside diameter, in (blank for automatic)<input id="bD" type="text" data-n inputmode="decimal" autocomplete="off" data-min="0"></label>
 <label style="grid-column:1/-1">Heads<select id="bh"><option value="to">Torispherical, for low pressure</option><option value="el">Elliptical 2:1, for high pressure</option></select></label>
@@ -487,7 +489,8 @@
 <label>Allowable stress, MPa<input id="bf" type="text" data-n inputmode="decimal" autocomplete="off" data-min="0"></label>
 <label>Weld efficiency, 0 to 1<input id="bE" type="text" data-n inputmode="decimal" autocomplete="off" data-min="0" data-max="1"></label>
 <label>Corrosion allowance, mm<input id="bC" type="text" data-n inputmode="decimal" autocomplete="off" data-min="0"></label>
-<label>Pressure margin, %<input id="bs" type="text" data-n inputmode="decimal" autocomplete="off" data-min="0"></label></div>
+<label>Pressure margin, %<input id="bs" type="text" data-n inputmode="decimal" autocomplete="off" data-min="0"></label>
+<label style="grid-column:1/-1">Horizontal: length / diameter (blank to choose by pressure)<input id="brr" type="text" data-n inputmode="decimal" autocomplete="off" data-min="1.5" data-max="10"></label></div>
 <p class="mute" style="margin:18px 0 8px"><small>Measured densities. Leave them blank to work them out from the components.</small></p><div class="f">
 <label>Gas, kg/m³<input id="brv" type="text" data-n inputmode="decimal" autocomplete="off" data-min="0"></label>
 <label>Liquid, kg/m³<input id="brl" type="text" data-n inputmode="decimal" autocomplete="off" data-min="0"></label></div></details></fieldset>
@@ -502,10 +505,11 @@
 <ul id="bmsg" class="msg"></ul><div class="row" id="bact"><button type="button" id="bcopy">Copy results</button></div></div></div>
 <div id="bdetail">
 <section data-tab="results" class="w"><h2>Where the feed goes</h2><p class="mute" id="bspn" style="margin:10px 0 18px"></p><div class="scroll"><table class="n" id="bsplit"></table></div></section>
-<section data-tab="results" class="w"><h2>What the diameter does</h2><p class="mute" style="margin:10px 0 18px">The same duty in standard diameters, in steps of 6 in. The table gives the gas velocity, the liquid level and how long the liquid is held. The lightest drum that passes is usually the cheapest. Choose one to load it.</p><div class="scroll"><table class="n" id="bopt"></table></div></section>
-<section data-tab="results" class="w"><h2>Vapour velocity factor</h2><p class="mute" style="margin:10px 0 14px"><span data-m="K_v"></span> against the separation factor. The line is the published equation for this chart.</p><svg id="bzone" role="img" aria-label="Chart of vapour velocity factor against separation factor"></svg></section>
+<section data-tab="results" class="w" id="bcmps"><h2>Vertical or horizontal</h2><p class="mute" style="margin:10px 0 18px">The same feed in both positions. A vertical drum takes less floor, and a horizontal one holds more liquid and is easier to reach.</p><div class="scroll"><table class="n" id="bcmp"></table></div></section>
+<section data-tab="results" class="w"><h2>What the diameter does</h2><p class="mute" style="margin:10px 0 18px">The same duty in standard diameters, in steps of 6 in. The table shows how the gas moves and how long the liquid is held. The lightest drum that passes is usually the cheapest. Choose one to load it.</p><div class="scroll"><table class="n" id="bopt"></table></div></section>
+<section data-tab="results" class="w"><div id="bzv"><h2>Vapour velocity factor</h2><p class="mute" style="margin:10px 0 14px"><span data-m="K_v"></span> against the separation factor. The line is the published equation for this chart.</p></div><div id="bzh" hidden><h2>Diameter against holding time</h2><p class="mute" style="margin:10px 0 14px">The line is the least diameter at this length to diameter ratio. More time needs a wider drum. The flat part, if there is one, is what the gas needs.</p></div><svg id="bzone" role="img" aria-label="Chart for the drum"></svg></section>
 <section data-tab="working" class="w"><h2>Working</h2><ol id="bsteps" class="steps"></ol></section>
-<section data-tab="sources" class="w"><h2>What this does not cover</h2><p style="margin-top:12px">Liquid and vapour follow Raoult's law, so mixtures that form an azeotrope or two liquid layers need a process simulator, and gases do not dissolve in the liquid. Enter your own liquid amounts for those. Demister pads, horizontal drums, hemispherical heads, liquid surges, foam, supports, the manhole and the gas and liquid outlet nozzles are left out.</p><p style="margin-top:12px">Price is left open. "Numbers for the cost estimate" on the Results tab lists the final sizes that a price method asks for.</p></section>
+<section data-tab="sources" class="w"><h2>What this does not cover</h2><p style="margin-top:12px">Liquid and vapour follow Raoult's law, so mixtures that form an azeotrope or two liquid layers need a process simulator, and gases do not dissolve in the liquid. Enter your own liquid amounts for those. Demister pads, hemispherical heads, liquid surges, foam, supports, the manhole, the gas and liquid outlet nozzles, and the boot that a horizontal drum gets when water settles out are left out.</p><p style="margin-top:12px">Price is left open. "Numbers for the cost estimate" on the Results tab lists the final sizes that a price method asks for.</p></section>
 <section data-tab="sources" class="w"><h2>Where the numbers come from</h2><div class="scroll" style="margin-top:16px"><table class="stack"><thead><tr><th>Item</th><th>Value</th><th>Source</th></tr></thead><tbody id="bsrc"></tbody></table></div><p class="mute" style="margin-top:14px"><small>† Read from a copy of this table, figure or value, not from the book itself. Look it up in the book before you cite it.</small></p>
 <div><h3 style="margin:34px 0 12px">Properties in this run</h3><div class="scroll"><table class="n" id="bprop"></table></div>
 <p class="mute" style="margin-top:12px"><small>Every constant of a compound is on the <a href="#components" style="color:inherit">component bank</a> page, with its source.</small></p></div></section></div>
@@ -518,7 +522,7 @@
 <p class="mute" style="margin-top:12px">Enter the liquid that flows to storage and how many days to keep, and run. The page picks a standard upright tank with a cone roof and a flat bottom, at atmospheric pressure.</p>
 <form id="yform">
 <fieldset><legend>Start from</legend><div>
-<label hidden>Equipment<select id="yun"><option value="compressor">Compressor</option><option value="gas-cooler">Gas cooler</option><option value="condenser">Condenser</option><option value="heat-exchanger">Heat exchanger</option><option value="pump">Pump</option><option value="knock-out-drum">Knock-out drum</option><option value="distillation">Distillation column</option><option value="storage-tank" selected>Storage tank</option></select></label>
+<label hidden>Equipment<select id="yun"><option value="compressor">Compressor</option><option value="gas-cooler">Gas cooler</option><option value="condenser">Condenser</option><option value="heat-exchanger">Heat exchanger</option><option value="pump">Pump</option><option value="knock-out-drum">Knock-out / reflux drum</option><option value="distillation">Distillation column</option><option value="storage-tank" selected>Storage tank</option></select></label>
 <label><span class="vh">Start from</span><select id="yxs"></select></label></div></fieldset>
 <fieldset><legend>Components in the liquid</legend>
 <div class="f"><div class="pick"><label for="yad">Search the Yaws bank</label><input id="yad" type="search" role="combobox" aria-expanded="false" aria-controls="yadl" aria-autocomplete="list" autocomplete="off" spellcheck="false" placeholder="Name or formula"><ul id="yadl" class="opts" role="listbox" aria-label="Compounds found" hidden></ul></div>
@@ -567,6 +571,7 @@
 <p style="margin:14px 0 34px" id="count"></p><div id="cats"></div></section></main>
 
 <script src="katex.min.js"></script>
+<script src="excel.js"></script>
 <script>
 {
 const $=i=>document.getElementById(i),R=8.314;
@@ -1107,7 +1112,7 @@ const CAT=[["Shared basis", "Used by every other page.", [["Component properties
 ["Heat exchanger, cooler or heater", "Type chosen for you: double pipe, shell-and-tube, kettle or forced circulation. Size, duty, utility, fouling allowance and pressure drop, also when the stream boils or condenses", "Basis: Kern, from the heat transfer course", "Working", "heat-exchanger"],
 ["Pump", "Pipe size, head, NPSH, power, motor and pump type", "Basis: Sinnott Figs. 5.6 and 10.62, Geankoplis Table 5.1-1 for fittings, NPSH margin above 0,6 m", "Working", "pump"],
 ["Expansion valve and recovery turbine", "Outlet state, flashing and recovered power", "Basis: Sinnott Fig. 3.6 with polytropic expansion", ""],
-["Knock-out drum", "Diameter, height, shell and head thickness, weight", "Basis: Evans (1980) Fig. 5-1 for vapour velocity, Walas for residence time, ASME shell equation", "Working", "knock-out-drum"],
+["Knock-out drum and reflux drum", "Vertical or horizontal: diameter, height or length, shell and head thickness, weight", "Basis: Evans (1980) Fig. 5-1 for a vertical drum, Sinnott section 10.9 for a horizontal one, Walas for holding times, ASME shell equation", "Working", "knock-out-drum"],
 ["Storage tank", "Volume from storage time, standard size, plate thickness per course, roof, bottom and weight", "Basis: Brownell and Young, Appendix E, with 15 days of storage and 80% fill", "Working", "storage-tank"],
 ["Mixer", "Static mixer and stirred vessel size", "Basis: Ulrich (1984) for residence time", ""],
 ["Fired heater", "Duty, fuel and combustion air", "Basis: Evans (1974) Figs. 1-7 to 1-18 with 2% heat loss", ""],
@@ -2228,7 +2233,7 @@ $('uopt').addEventListener('click',e=>{const b=e.target.closest('button');if(!b|
 $('ucopy').addEventListener('click',async()=>{if(!ul)return;const{v,d,rec}=ul,L=d.L,pu=$('upu').value,t=cpt([['Pump type',ul.type],['Reason',$('uwhy').textContent],['Liquid temperature (C)',v.uT],[`Pressure in the first vessel (${pu} abs)`,v.up1/uu()],[`Pressure in the second vessel (${pu} abs)`,v.up2/uu()],['Liquid level above the pump (m)',v.uz1],['Outlet above the pump (m)',v.uz2],['Flow (kg/h)',L.M],['Flow with margin (m3/h)',d.Qh],['Density (kg/m3)',L.rho],['Viscosity (cP)',L.mu],['Vapour pressure (bar)',L.pv],['Pipe before the pump',NPS[d.i1][0]+' in'],['Pipe after the pump',NPS[d.i2][0]+' in'],['Velocity before the pump (m/s)',d.s.v],['Velocity after the pump (m/s)',d.d.v],['Friction head (m)',d.hf],['Total head (m)',d.H],...(rec?[]:[['Motor poles',d.po],['Speed (rpm)',d.n],['Specific speed, whole head',d.Ns]]),['Hydraulic power (kW)',d.Pt],['Pump efficiency (%)',d.ep*100],['Shaft power (kW)',d.Ps],['Motor efficiency (%)',v.uem*100],['Electricity (kW)',d.Pm],['Standard motor (HP)',d.nema||'above 900'],['NPSH available (m)',d.na],['NPSH required (m)',rec?'from the maker':d.nr],['Checks',$('uch').textContent],[],['Liquid','Flow (kg/h)','Mass fraction','Mole fraction'],...L.L.map(q=>[q.n,q.m,q.w,q.x]),...[...$('umsg').children].map((e,i)=>[i?'':'Notes',e.textContent])].map(r=>r.map(c=>typeof c=='number'?+c.toPrecision(7):c)));
  try{await navigator.clipboard.writeText(t);$('ucopy').textContent='Copied with decimal commas'}catch{$('ucopy').textContent='Copy was blocked'}setTimeout(()=>$('ucopy').textContent='Copy results',2500)});
 
-// ---------- Knock-out drum. Vertical, no demister. Evans, Walas, ASME, Brownell and Young ----------
+// ---------- Knock-out drum and reflux drum, no demister. Vertical: Evans. Horizontal: Sinnott. Walas, ASME, Brownell and Young ----------
 const NOD=[.84,1.05,1.315,1.66,1.9,2.375,2.875,3.5,4.5,6.625,8.625,10.75,12.75,14,16,18,20,24]; // outside diameters for NPS, in
 const PL=[[3/16,'3/16'],[1/4,'1/4'],[5/16,'5/16'],[3/8,'3/8'],[7/16,'7/16'],[1/2,'1/2'],[5/8,'5/8'],[3/4,'3/4'],[7/8,'7/8'],[1,'1'],[1.125,'1 1/8'],[1.25,'1 1/4'],[1.375,'1 3/8'],[1.5,'1 1/2'],[1.625,'1 5/8'],[1.75,'1 3/4'],[1.875,'1 7/8'],[2,'2'],[2.25,'2 1/4'],[2.5,'2 1/2'],[2.75,'2 3/4'],[3,'3']];
 // allowable stress in tension, psi, at metal temperature in F. Brownell and Young, Table 13.1 (carbon steel) and App. D, Item 4 (SA-240)
@@ -2240,12 +2245,14 @@ const plate=t=>PL.find(p=>p[0]>=t-1e-9)||(t>3?(q=>[q/4,Math.floor(q/4)+['',' 1/4
 const BS=[['Blank simulation',{c:[],bP:'',bT:''}],
 ['Wet CO₂ and hydrogen at 8 bar (made up)',{c:[['Carbon dioxide',6000],['Hydrogen',150],['Water',4060]],bP:8,bT:40}],
 ['Nitrogen with benzene and toluene (made up)',{c:[['Nitrogen',8000],['Benzene',3000],['Toluene',3000]],bP:3,bT:30}],
-['Partly boiled ethanol and water, own amounts (made up)',{c:[['Ethanol',4000],['Water',12000]],bP:1.5,bT:98,bsp:'own',o:{'Ethanol':2200,'Water':10800}}]];
+['Partly boiled ethanol and water, own amounts (made up)',{c:[['Ethanol',4000],['Water',12000]],bP:1.5,bT:98,bsp:'own',o:{'Ethanol':2200,'Water':10800}}],
+['Reflux drum under a benzene column (made up)',{c:[['Benzene',12000],['Toluene',60]],bP:1.1,bT:75,bse:'ac',bt:5}],
+['Nitrogen with a lot of hexane at 6 bar (made up)',{c:[['Nitrogen',150],['n-Hexane',20000]],bP:6,bT:40}]];
 const jWM=[[42,.25],[60,.3125],[1e9,.375]]; // Walas: least plate for stiffness by diameter in in. The book prints 0.25, 0.32 and 0.38 in, which are the plates 1/4, 5/16 and 3/8
 const jx=l=>l.join(', ').replace(/, (?!.*, )/,' and ');
 const SEND={cs:[427,'carbon steel'],ss:[343,'stainless 316']}; // hottest metal in the stress tables, C
-const BD0={bpu:'bar',bba:'kg',btt:'',bsp:'auto',bt:10,bD:'',bh:'to',bm:'cs',bf:94.8,bE:.8,bC:3.175,bs:20,brv:'',brl:''};
-const BF=['bpu','bba','bm','bh','bsp','btt','bP','bT','bt','bD','bf','bE','bC','bs','brv','brl'],BSEL=['bpu','bba','bm','bh','bsp'],BOPT=['brv','brl','bD','btt'];
+const BD0={bpu:'bar',bba:'kg',btt:'',bsp:'auto',bse:'ko',bor:'auto',brr:'',bt:10,bD:'',bh:'to',bm:'cs',bf:94.8,bE:.8,bC:3.175,bs:20,brv:'',brl:''};
+const BF=['bpu','bba','bm','bh','bsp','bse','bor','brr','btt','bP','bT','bt','bD','bf','bE','bC','bs','brv','brl'],BSEL=['bpu','bba','bm','bh','bsp','bse','bor'],BOPT=['brv','brl','bD','btt','brr'];
 const vok=r=>r[2]&&r[5]&&r[6]&&r[8]!=null, // what this page needs from the bank
  vi=n=>gi(n)||(r=>[r[0],r[1],r[2],r[5],r[6],r[8],[0,0,0,0,0],r[12],[],r])(BI.get(n));
 function vmix(a){ // Kay's rule, as gmix, for compounds that may have no gas heat capacity
@@ -2255,8 +2262,9 @@ function vmix(a){ // Kay's rule, as gmix, for compounds that may have no gas hea
 function dfluid(v){ // v.a: [[name, kg/h]] of the feed, v.o: own liquid in kg/h by name, or null for Raoult's law
  const T=v.bT+273.15,F=vmix(v.a),fl=v.o?null:drop(F,T,v.bP),l=F.L.map((c,i)=>fl?fl.l[i]:Math.min(F.kg[i],+v.o[c[0]]||0)),g=F.kg.map((x,i)=>Math.max(0,x-l[i]));
  const WL=l.reduce((a,b)=>a+b,0),WV=g.reduce((a,b)=>a+b,0),nm=F.L.map(c=>c[0]);
- if(!(WL>1e-9*F.m)||!(WV>1e-9*F.m))return{T,F,fl,l,g,WL,WV};
- const x=vmix(nm.map((n,i)=>[n,g[i]])),z=pr(x,T,v.bP),gd=nm.map((n,i)=>l[i]>0&&T>=utc(BI.get(n))),L=pliq(nm.map((n,i)=>[n,gd[i]?0:l[i]]),T,v.own,{r:v.brl,u:1,p:0}); // gd: dissolved gas, not in the liquid density
+ const none=!(WV>1e-9*F.m);if(!(WL>1e-9*F.m)||none&&v.bse!='ac')return{T,F,fl,l,g,WL,WV};
+ const x=none?null:vmix(nm.map((n,i)=>[n,g[i]])),z=none?null:pr(x,T,v.bP),gd=nm.map((n,i)=>l[i]>0&&T>=utc(BI.get(n))),L=pliq(nm.map((n,i)=>[n,gd[i]?0:l[i]]),T,v.own,{r:v.brl,u:1,p:0}); // gd: dissolved gas, not in the liquid density
+ if(none)return{T,F,none,gd:nm.filter((n,i)=>gd[i]),fl,l,g:g.map(()=>0),WL,WV:0,L,rL:L.rho}; // a total condenser: only liquid
  return{T,F,gd:nm.filter((n,i)=>gd[i]),fl,l,g,WL,WV,x,z,L,rV:v.brv||v.bP*100*x.MW/(z.Z*R*T),rL:L.rho};
 }
 function head(ID,OD,t){ // torispherical: crown radius = OD, knuckle = 6% of OD, straight flange 2.5 in
@@ -2276,15 +2284,39 @@ function drum(v,o={}){ // o: fixed values, used only for checks
  const un=(QV+QL)/(Math.PI/4*(NPS[k][1]*IN)**2),hv=Math.max(48,36+NOD[k]/2),hc=Math.max(18,12+NOD[k]/2),V=QL*60*v.bt,HL=D=>V/(Math.PI/4*(D*IN)**2)/IN;
  let D=v.bD;const a=()=>{let d=Math.max(12,Math.ceil(Dm/6-1e-9)*6);while((hv+hc+HL(d))/d>5)d+=6;return d};const Da=a();if(!D)D=Da;
  const h0=HL(D),r0=(hv+hc+h0)/D,h=r0<3?3*D-hv-hc:h0,H=hv+hc+h,A=Math.PI/4*(D*IN)**2,t=A*h*IN/QL/60;
- const Pl=rL*G0*h*IN/1e5,P=(1+v.bs/100)*(v.bP+Pl),p=P*PSI,S=v.bf*PSI*10,Cc=v.bC/25.4,ts=p*D/2/(S*v.bE-.6*p)+Cc,s0=plate(ts),vc=v.bP<1.013?vac(D,H,Cc,v.bh=='el'?D/4:.17*D):null,s=v.bP<1.013?(vc&&s0&&vc.s[0]>s0[0]?vc.s:vc&&s0):s0,lim=.385*S*v.bE;
- const e={s0,vc,q,X,K,um,QV,QL,Am,Dm,rm,n0,n1,big,lo,k,un,hv,hc,V,D,Da,h0,r0,h,H,ra:H/D,t,u:QV/A,Pl,P,p,S,Cc,ts,s,lim};
+ const e=dwall(v,{q,X,K,um,QV,QL,Am,Dm,rm,n0,n1,big,lo,k,un,hv,hc,V,D,Da,h0,r0,h,H,ra:H/D,t,u:QV/A},rL);
+ if(e.m)e.eb=Math.max(Math.abs(e.u*A/QV-1),Math.abs((h+hv+hc)/H-1),Math.abs(A*h*IN*rL/(WL/60*t)-1));return e;
+}
+function dwall(v,e,rL){ // wall, heads, volume and weight of a drum. D inside diameter, H shell length and h liquid level, all in in
+ const{D,H,h}=e,A=Math.PI/4*(D*IN)**2,Pl=rL*G0*h*IN/1e5,P=(1+v.bs/100)*(v.bP+Pl),p=P*PSI,S=v.bf*PSI*10,Cc=v.bC/25.4,ts=p*D/2/(S*v.bE-.6*p)+Cc,s0=plate(ts),vc=v.bP<1.013?vac(D,H,Cc,v.bh=='el'?D/4:.17*D):null,s=v.bP<1.013?(vc&&s0&&vc.s[0]>s0[0]?vc.s:vc&&s0):s0,lim=.385*S*v.bE;
+ Object.assign(e,{s0,vc,Pl,P,p,S,Cc,ts,s,lim});
  if(!s||p>lim)return e;
  const OD=D+2*s[0],el=v.bh=='el',th=(el?p*D/(2*S*v.bE-.2*p):.885*p*OD/(S*v.bE-.1*p))+Cc,hp=plate(vc?Math.max(th,vach(el?.9*OD:OD,Cc)):th),vs=A*(H+5)*IN,vh=2*(el?Math.PI/24:.081)*(D*IN)**3;
  const hd=(el?ellip:head)(D,OD,hp[0]),ms=Math.PI/4*(OD*OD-D*D)*H*IN**3*7850,mh=2*hd.S*hp[0]*IN**3*7850;
- return{...e,OD,el,th,hp,hd,ms,mh,vs,vh,vol:vs+vh,m:ms+mh,HT:(H+2*hd.OA)*IN,eb:Math.max(Math.abs(e.u*A/QV-1),Math.abs((h+hv+hc)/H-1),Math.abs(A*h*IN*rL/(WL/60*t)-1))};
+ return Object.assign(e,{OD,el,th,hp,hd,ms,mh,vs,vh,vol:vs+vh,m:ms+mh,HT:(H+2*hd.OA)*IN});
+}
+// Horizontal drum, half full. Sinnott, section 10.9: the gas must stay long enough for the droplets to fall onto the liquid
+const HZR=P=>P<=20?3:P<=35?4:5; // length over diameter by operating pressure in bar
+function drumh(v,o={}){
+ const q=o.q||dfluid(v),{WV,WL,rV,rL}=q,gas=!q.none,pi=Math.PI,r=v.brr||HZR(v.bP),QV=gas?WV/rV/3600:0,QL=WL/rL/3600,V=QL*60*v.bt;
+ const X=gas?WL/WV*Math.sqrt(rV/rL):Infinity,ut=gas?.07*Math.sqrt((rL-rV)/rV):0,ua=.15*ut; // 0,15: no demister
+ const Dg=gas?Math.sqrt(4*QV/(pi*r*ua))/IN:0,Dl=Math.cbrt(8*V/(pi*r))/IN,Dm=Math.max(Dg,Dl),Dn=gas?24:12,Da=Math.max(Dn,Math.ceil(Dm/6-1e-9)*6),D=v.bD||Da; // 24 in: half of it leaves 12 in of gas space
+ const A=pi/4*(D*IN)**2,Lg=gas?4*QV/(pi*ua*D*IN)/IN:0,Ll=2*V/A/IN,H=Math.max(r*D,Lg,Ll),h=D/2,t=A/2*H*IN/QL/60,u=gas?QV/(A/2):0,tg=gas?H*IN/u:0,td=gas?h*IN/ua:0;
+ let k,n0,n1,rm,big,lo;
+ if(gas){rm=(WL+WV)/(WL/rL+WV/rV);n1=100*UN/Math.sqrt(rm);n0=60*UN/Math.sqrt(rm);const id=u=>Math.sqrt(4*(QV+QL)/u/pi)/IN;big=id(n0);lo=id(n1);k=NPS.findLastIndex(p=>p[1]<=big);if(k<0||NPS[k][1]<lo)k=NPS.findIndex(p=>p[1]>=lo)}
+ else k=NPS.findIndex(p=>QL/(pi/4*(p[1]*IN)**2)<=(1.3+p[1]/6)*.3048); // only liquid, running down by gravity: Walas, line to a pump
+ if(k<0)return null;
+ const un=(QV+QL)/(pi/4*(NPS[k][1]*IN)**2);if(!gas)n1=(1.3+NPS[k][1]/6)*.3048;
+ const e=dwall(v,{hz:1,q,gas,X,r,QV,QL,V,ut,ua,Dg,Dl,Dm,Dn,Da,D,Lg,Ll,H,h,ra:H/D,t,u,tg,td,k,un,n0,n1,rm,big,lo},rL);
+ if(e.m)e.eb=Math.max(Math.abs(A/2*H*IN*rL/(WL/60*t)-1),gas?Math.abs(u*A/2/QV-1):0);return e;
+}
+function dpick(v,q){ // which position, and why
+ const h=w=>{const d=drumh(v,{q});if(d)d.why=w;return d},u=w=>{const d=drum(v,{q});if(d)d.why=w;return d};
+ if(v.bor=='h')return h('own');if(v.bor=='v')return u('own');if(v.bse=='ac')return h('ac');
+ const d=u('sep');return d&&d.X>5?h('X')||d:d;
 }
 let bl=null,bran='',bwt=null,bun1='bar',BO={},BM={},bok='',bmk=''; // BO: own liquid kg/h, BM: own liquid density, by name
-const bown=()=>{$('bxs').value='-1'},bu=()=>$('bpu').value=='atm'?ATM:1,BQ=feed('b',bown,()=>bsum1(),vok,r=>'no '+[[r[5]&&r[6],'critical data'],[r[8]!=null||!r[5],'acentric factor']].filter(a=>!a[0]).map(a=>a[1]).join(' or ')+' in Yaws');
+const bown=()=>{$('bxs').value='-1';$('bfrom').hidden=true},bu=()=>$('bpu').value=='atm'?ATM:1,BQ=feed('b',bown,()=>bsum1(),vok,r=>'no '+[[r[5]&&r[6],'critical data'],[r[8]!=null||!r[5],'acentric factor']].filter(a=>!a[0]).map(a=>a[1]).join(' or ')+' in Yaws');
 $('bxs').innerHTML='<option value="-1">My own input</option>'+BS.map((x,i)=>`<option value="${i}">${x[0]}</option>`).join('');
 const bstress=()=>{const m=$('bm').value,o=m=='own';$('bf').readOnly=!o;if(!o&&!isNaN(num('bT')))$('bf').value=+(stress(m,num('bT')+28)/PSI/10).toFixed(1)};
 const bstate=()=>JSON.stringify([BQ.s,BO,BM,BF.map(i=>$(i).value)]);
@@ -2306,13 +2338,13 @@ function bread(){
  if(v.o)bcan().forEach((n,i)=>{const x=v.o[n],m=v.a.find(r=>r[0]==n)[1];need('bo'+i,x!==''&&+x>=0&&!(+x>m*(1+1e-6)),`Liquid ${low(n)}, from 0 to the ${isFinite(m)?f(m,m<100?2:0)+' ':''}kg/h in the feed.`)});
  bno().forEach((n,i)=>need('bn'+i,BM[n]?.r>0,`A liquid density for ${low(n)}, above 0.`));
  need('brv',v.brv===undefined||v.brv>0,'A gas density above 0, or blank.');need('brl',v.brl===undefined||v.brl>0,'A liquid density above 0, or blank.');
- need('bt',v.bt>0,'A holding time above 0.');need('bD',v.bD===undefined||v.bD>=6,'A diameter of at least 6 in, or blank.');
+ need('bt',v.bt>0,'A holding time above 0.');need('brr',v.brr===undefined||v.brr>=1.5&&v.brr<=10,'A length to diameter ratio from 1,5 to 10, or blank.');need('bD',v.bD===undefined||v.bD>=6,'A diameter of at least 6 in, or blank.');
  need('bf',v.bf>0||v.bm!='own','An allowable stress above 0.');need('bE',v.bE>0&&v.bE<=1,'A weld efficiency above 0 and at most 1.');need('bC',v.bC>=0,'A corrosion allowance, 0 or more.');need('bs',v.bs>=0,'A pressure margin, 0 or more.');
  return{v,bad};
 }
 function bsum1(){
  bstress();BQ.total();bextra();
- const{bad}=bread(),same=bl&&bran==bstate();$('bst').textContent=bad.length?need1(bad):same?`Up to date: ${g(bl.d.D)} in wide, ${f(bl.d.HT)} m high`:'Ready to run';$('bwait').querySelector('h2').textContent='Not run yet';$('bst').className=bad.length?'st0':'';
+ const{bad}=bread(),same=bl&&bran==bstate();$('bst').textContent=bad.length?need1(bad):same?`Up to date: ${bl.d.hz?'horizontal':'vertical'}, ${g(bl.d.D)} in wide, ${f(bl.d.HT)} m ${bl.d.hz?'long':'high'}`:'Ready to run';$('bwait').querySelector('h2').textContent='Not run yet';$('bst').className=bad.length?'st0':'';
  $('bold').hidden=!bl||same;$('bgood').classList.toggle('stale',!!bl&&!same);
  if(!bl){$('bwait').hidden=false;$('bgood').hidden=$('bdetail').hidden=$('bact').hidden=true;$('bwait').querySelector('p').textContent=bad.length?'These are still needed:':'Everything is filled in. Press Run simulation.';$('bmsg').innerHTML=bad.map(x=>`<li>${x}</li>`).join('')}
  return bad;
@@ -2321,11 +2353,13 @@ const bfail=t=>{bl=null;bsum1();$('bwait').querySelector('p').textContent='This 
 function brun(){
  if(bsum1().length)return false;
  const{v}=bread(),q=dfluid(v),at=`${g(v.bT)} °C and ${f(v.bP/bu(),2)} ${$('bpu').value}`;
- if(!q.x)return bfail(q.WL>0?`Everything is liquid${v.o?'':` at ${at}`}, so there is no gas to separate and no drum is needed.`:v.o?'All your liquid amounts are 0. Enter at least one, or let the page work it out.':`Everything is gas at ${at}, so there is no liquid to knock out. Cool the feed or raise its pressure, or enter your own liquid amounts.${(b=>b.length?` For ${b.map(c=>low(c[0])).join(' and ')}, ${PVB}`:'')(q.F.L.filter(c=>pvbad(BI.get(c[0]))))}`);
- if(v.brv===undefined&&!(Math.abs(q.z.r)<1e-8))return bfail('The gas is too close to condensing for the gas equation used here. Check the split, or enter your own gas density under More settings.');
- if(!(q.rL>0)||!(q.rV>0))return bfail('A density is not possible at these conditions. Enter your own under More settings.');
- if(!(q.rV<q.rL*.5))return bfail(`Gas density is ${f(q.rV,0)} kg/m³ against ${f(q.rL,0)} for the liquid. This method needs a gas much lighter than the liquid.`);
- const d=drum(v,{q});if(!d)return bfail('The feed needs an inlet larger than 24 in. Split it between drums.');
+ if(!q.x&&!q.none)return bfail(q.WL>0?`Everything is liquid${v.o?'':` at ${at}`}, so there is no gas to separate and no knock-out drum is needed. For a drum that holds this liquid, choose "Reflux drum" under What it does.`:v.o?'All your liquid amounts are 0. Enter at least one, or let the page work it out.':`Everything is gas at ${at}, so there is no liquid to knock out. ${v.bse=='ac'?'A reflux drum comes after the condenser, so enter the temperature that the condenser cools it to.':'Cool the feed or raise its pressure, or enter your own liquid amounts.'}${(b=>b.length?` For ${b.map(c=>low(c[0])).join(' and ')}, ${PVB}`:'')(q.F.L.filter(c=>pvbad(BI.get(c[0]))))}`);
+ if(q.none&&v.bor=='v')return bfail('This feed is all liquid, and the page sizes a vertical drum only for gas and liquid together. Choose "Horizontal" or "Choose for me". A drum that only holds liquid usually lies down (Walas).');
+ if((q.none||!isFinite(q.rL))&&!(q.rL>0&&isFinite(q.rL)))return bfail('The liquid holds only compounds above their critical temperature, so they cannot be a liquid here. Lower the temperature, or enter your own liquid density under More settings.');
+ if(!q.none&&v.brv===undefined&&!(Math.abs(q.z.r)<1e-8))return bfail('The gas is too close to condensing for the gas equation used here. Check the split, or enter your own gas density under More settings.');
+ if(!q.none&&(!(q.rL>0)||!(q.rV>0)))return bfail('A density is not possible at these conditions. Enter your own under More settings.');
+ if(!q.none&&!(q.rV<q.rL*.5))return bfail(`Gas density is ${f(q.rV,0)} kg/m³ against ${f(q.rL,0)} for the liquid. This method needs a gas much lighter than the liquid.`);
+ const d=dpick(v,q);if(!d)return bfail('The feed needs an inlet larger than 24 in. Split it between drums.');
  if(v.bP<1.013&&!d.vc)return bfail('No plate up to 3 in holds this vacuum. Use a smaller diameter or two drums.');
  if(d.p>d.lim)return bfail(`The design pressure of ${f(d.P,0)} bar is above the thin-wall limit of ${f(d.lim/PSI,0)} bar for this material. Use a stronger one.`);
  bl={v,d};bran=bstate();if(!bwt||$('bxs').value=='-1')try{localStorage.setItem('plantcalc-drum2',JSON.stringify({x:$('bxs').value,c:BQ.s,o:BO,m:BM,f:Object.fromEntries(BF.map(i=>[i,$(i).value]))}))}catch{}
@@ -2335,19 +2369,21 @@ const s4=x=>x&&Math.abs(x)<1e-4?nc(x.toExponential(3)):f(x,Math.min(8,Math.max(3
 // what the chosen steel cannot hold, and what has no data
 const bmat=()=>{const{v,d}=bl,c=cor(d.q.L.L.map(c=>[c.n,c.w]),v.bT);const F=d.q.F,hg=wacid(F.L.map((c,i)=>[c[0],d.q.l[i],F.y[i]>0])).filter(n=>HALO.test(cap1(n))&&n!='sulfuric acid'&&F.kg[F.L.findIndex(c=>low(c[0])==n)]>5e-4*F.m);return v.bm=='own'?[]:[...new Set([...(v.bm=='cs'?c.cs:c.s6),...hg])]},bother=()=>{const{v,d}=bl,no=cor(d.q.L.L.map(c=>[c.n,c.w]),v.bT).no;return no.length?`No corrosion data here for ${jx(no)}: look it up before you choose the steel.`:''};
 function bshow(){
- const{v,d}=bl,q=d.q,n=NPS[d.k][0],up=d.h>d.h0+1e-9,F=q.F,used=q.L.L,d0=Math.max(12,Math.ceil(d.Dm/6-1e-9)*6),fx=d.hv+d.hc,Dg=Math.max(d0,Math.ceil(fx/30-1e-9)*6),pm=p=>`${p[1]} in (${f(p[0]*25.4,1)} mm)`,mat=v.bm=='cs'?'Carbon steel SA-285 C':v.bm=='ss'?'Stainless SA-240 316':'Your own';bl.mat=mat;
+ const{v,d}=bl,q=d.q,hz=!!d.hz,gas=!q.none,ac=v.bse=='ac',n=NPS[d.k][0],up=!hz&&d.h>d.h0+1e-9,F=q.F,used=q.L.L,d0=Math.max(12,Math.ceil(d.Dm/6-1e-9)*6),fx=d.hv+d.hc,Dg=Math.max(d0,Math.ceil(fx/30-1e-9)*6),pm=p=>`${p[1]} in (${f(p[0]*25.4,1)} mm)`,mat=v.bm=='cs'?'Carbon steel SA-285 C':v.bm=='ss'?'Stainless SA-240 316':'Your own';bl.mat=mat;
  $('bwait').hidden=true;$('bgood').hidden=$('bdetail').hidden=$('bact').hidden=false;
- $('bcap').textContent=`Inside diameter for ${f(q.WV,0)} kg/h of gas and ${f(q.WL,q.WL<100?1:0)} kg/h of liquid`;
+ $('bcap').textContent=`Inside diameter of a ${hz?'horizontal':'vertical'} ${ac?'reflux':'knock-out'} drum for ${gas?`${f(q.WV,0)} kg/h of gas and `:''}${f(q.WL,q.WL<100?1:0)} kg/h of liquid`;
  $('bB').innerHTML=f(d.D*IN)+' <span>m</span>';
- $('bwhy').textContent=v.bD!==undefined?`This is your own diameter. The gas alone needs at least ${f(d.Dm*IN)} m.`:d.D>Dg?`The gas alone would fit in ${f(d0*IN)} m, but ${g(v.bt)} min of liquid would make that drum too tall, so it is wider.`:d.D>d0?`The gas alone would fit in ${f(d0*IN)} m. The fixed gas space above the inlet and the gap below it take ${f(fx*IN)} m, so a drum that narrow would be taller than 5 diameters.`:`Set by the gas: above ${f(d.um,2)} m/s it would carry liquid away.`;
- $('bkey').innerHTML=[['Diameter',g(d.D)+' in'],['Height, heads included',f(d.HT)+' m'],['Vessel volume',f(d.vol,d.vol<100?2:0)+' m³'],['Shell plate',pm(d.s)],['Head plate',pm(d.hp)],['Empty weight',f(d.m,0)+' kg'],['Inlet nozzle',n+' in'],['Liquid holding time',f(up?v.bt:d.t,1)+' min'],['Gas flow',f(d.QV*3600,d.QV*3600<100?1:0)+' m³/h'],['Liquid flow',f(d.QL*3600,d.QL*3600<.1?4:2)+' m³/h'],['Design pressure, abs',f(d.P,1)+' bar'],['Design temperature',f(v.bT+28,0)+' °C']].map(a=>`<div><dt>${a[0]}</dt><dd>${a[1]}</dd></div>`).join('');
- const rr=q.fl?Math.abs(F.y.reduce((s,z,i)=>s+z*(q.fl.K[i]-1)/(1+q.fl.V*(q.fl.K[i]-1)),0)):0,eb=Math.max(d.eb,rr,Math.abs((q.WL+q.WV)/F.m-1));
- const bac=bmat(),wetc=wacid(F.L.map((c,i)=>[c[0],q.l[i],F.y[i]>0])).filter(n=>!HALO.test(cap1(n))),bice=q.L.L.filter(c=>c.w>.5&&c.r[3]&&q.T<c.r[3]-.01),ck=[...(bac.length?[['Material',mat,`no ${jx(bac)} on this steel`,false,`It loses more than 1 mm a year (Alleima corrosion tables). ${bac.some(n=>HALO.test(cap1(n)))?'Stainless 316 does not hold it with water either. Take a lining, graphite or a nickel alloy from a corrosion table.':steel(q.L.L.map(c=>[c.n,c.w]),v.bT)}`]]:[]),...(bice.length?[['State',`${jx(bice.map(c=>low(c.n)))} frozen`,'liquid',false,`It freezes at ${f(bice[0].r[3]-273.15,1)} °C. Run the drum warmer, or check the freezing point of this mixture.`]]:[]),...(!d.el&&3*d.hp[0]>d.hd.i?[['Head shape',`corner radius ${f(d.hd.i,1)} in`,`at least 3 times the plate, ${f(3*d.hp[0],1)} in (ASME)`,false,'Choose elliptical heads.']]:[]),...(v.bm=='cs'&&Math.max(d.s[0],d.hp[0])>2?[['Plate of SA-285 C',Math.max(d.s[0],d.hp[0])==d.s[0]?d.s[1]+' in':d.hp[1]+' in','at most 2 in, the thickest that is made',false,'Take a stronger pressure vessel steel, such as SA-516 70, under "Your own stress".']]:[]),['Diameter',g(d.D)+' in','at least '+f(d.Dm,1)+' in',d.D>=d.Dm-1e-9,'The gas would carry liquid out. Use a larger diameter.'],
+ $('bwhy').textContent=hz?`${d.why=='ac'?'A reflux drum usually lies down (Walas). ':d.why=='X'?`It lies down because there is far more liquid than gas: the separation factor is ${f(d.X)}, and the chart for a vertical drum ends at 5. `:''}${v.bD!==undefined?`This is your own diameter. At a length of ${g(d.r)} diameters the flow needs ${f(d.Dm*IN)} m.`:d.Dm<=d.Dn&&d.D==d.Dn?gas?'The flow is small, so the least width of 24 in is used. Half of that leaves 12 in of space for the gas.':'The flow is small, so the least width of 12 in is used.':d.Dg>d.Dl?'Set by the gas: in a narrower drum it would leave before the droplets have fallen onto the liquid.':`Set by the liquid: ${g(v.bt)} min of it must fit in the lower half.`}`:v.bD!==undefined?`This is your own diameter. The gas alone needs at least ${f(d.Dm*IN)} m.`:d.D>Dg?`The gas alone would fit in ${f(d0*IN)} m, but ${g(v.bt)} min of liquid would make that drum too tall, so it is wider.`:d.D>d0?`The gas alone would fit in ${f(d0*IN)} m. The fixed gas space above the inlet and the gap below it take ${f(fx*IN)} m, so a drum that narrow would be taller than 5 diameters.`:`Set by the gas: above ${f(d.um,2)} m/s it would carry liquid away.`;
+ $('bkey').innerHTML=[['Position',hz?'Horizontal':'Vertical'],['Diameter',g(d.D)+' in'],[hz?'Length, heads included':'Height, heads included',f(d.HT)+' m'],['Vessel volume',f(d.vol,d.vol<100?2:0)+' m³'],['Shell plate',pm(d.s)],['Head plate',pm(d.hp)],['Empty weight',f(d.m,0)+' kg'],['Inlet nozzle',n+' in'],[hz?'Holds liquid, half full, for':'Liquid holding time',f(up?v.bt:d.t,(up?v.bt:d.t)<1000?1:0)+' min'],['Gas flow',gas?f(d.QV*3600,d.QV*3600<100?1:0)+' m³/h':'None'],['Liquid flow',f(d.QL*3600,d.QL*3600<.1?4:2)+' m³/h'],['Design pressure, abs',f(d.P,1)+' bar'],['Design temperature',f(v.bT+28,0)+' °C']].map(a=>`<div><dt>${a[0]}</dt><dd>${a[1]}</dd></div>`).join('');
+ const rr=q.fl&&gas?Math.abs(F.y.reduce((s,z,i)=>s+z*(q.fl.K[i]-1)/(1+q.fl.V*(q.fl.K[i]-1)),0)):0,eb=Math.max(d.eb,rr,Math.abs((q.WL+q.WV)/F.m-1));
+ const bac=bmat(),wetc=wacid(F.L.map((c,i)=>[c[0],q.l[i],F.y[i]>0])).filter(n=>!HALO.test(cap1(n))),bice=q.L.L.filter(c=>c.w>.5&&c.r[3]&&q.T<c.r[3]-.01),ck=[...(bac.length?[['Material',mat,`no ${jx(bac)} on this steel`,false,`It loses more than 1 mm a year (Alleima corrosion tables). ${bac.some(n=>HALO.test(cap1(n)))?'Stainless 316 does not hold it with water either. Take a lining, graphite or a nickel alloy from a corrosion table.':steel(q.L.L.map(c=>[c.n,c.w]),v.bT)}`]]:[]),...(bice.length?[['State',`${jx(bice.map(c=>low(c.n)))} frozen`,'liquid',false,`It freezes at ${f(bice[0].r[3]-273.15,1)} °C. Run the drum warmer, or check the freezing point of this mixture.`]]:[]),...(!d.el&&3*d.hp[0]>d.hd.i?[['Head shape',`corner radius ${f(d.hd.i,1)} in`,`at least 3 times the plate, ${f(3*d.hp[0],1)} in (ASME)`,false,'Choose elliptical heads.']]:[]),...(v.bm=='cs'&&Math.max(d.s[0],d.hp[0])>2?[['Plate of SA-285 C',Math.max(d.s[0],d.hp[0])==d.s[0]?d.s[1]+' in':d.hp[1]+' in','at most 2 in, the thickest that is made',false,'Take a stronger pressure vessel steel, such as SA-516 70, under "Your own stress".']]:[]),...(hz?[...(gas?[['Droplets reach the liquid',`gas stays ${f(d.tg,d.tg<100?1:0)} s`,`at least ${f(d.td,d.td<100?1:0)} s, the time a droplet needs to fall`,d.tg>=d.td*(1-1e-9),'The gas would carry liquid out. Use a larger diameter.'],['Space for the gas',`${f(d.D/2,1)} in`,'at least 12 in above the liquid',d.D/2>=12-1e-9,'Use a diameter of at least 24 in.']]:[]),
+ ['Liquid holding time',f(d.t,d.t<1000?1:0)+' min','at least '+g(v.bt)+' min, half full',d.t>=v.bt*(1-1e-9),'Use a larger diameter.'],
+ ['Length to diameter',f(d.ra),'2,5 to 5',d.ra>=2.5-1e-9&&d.ra<=5+1e-9,d.ra>5?'Use a larger diameter, or a shorter holding time.':'Use a larger ratio under More settings.']]:[['Diameter',g(d.D)+' in','at least '+f(d.Dm,1)+' in',d.D>=d.Dm-1e-9,'The gas would carry liquid out. Use a larger diameter.'],
  ['Height to diameter',f(d.ra),'3 to 5',d.ra>=3-1e-9&&d.ra<=5+1e-9,fx/d.D>5?'The gas space and the gap alone are taller than 5 diameters. Use a larger diameter.':'Use a larger diameter or a shorter holding time.'],
- ['Separation factor',f(d.X,4),'at most 5, the end of the chart',d.X<=5,'There is far more liquid than gas. Use a horizontal drum.'],
- ['Inlet velocity',f(d.un,1)+' m/s','at most '+f(d.n1,1)+' m/s',d.un<=d.n1*(1+1e-9),'Use a larger inlet.'],
+ ['Separation factor',f(d.X,4),'at most 5, the end of the chart',d.X<=5,'There is far more liquid than gas. Choose "Horizontal" under Position.']]),
+ ['Inlet velocity',f(d.un,1)+' m/s','at most '+f(d.n1,1)+' m/s'+(gas?'':', for a liquid that runs down by itself'),d.un<=d.n1*(1+1e-9),'Use a larger inlet.'],
  ['Design pressure',f(d.P,1)+' bar','at most '+f(d.lim/PSI,0)+' bar for a thin wall',d.p<=d.lim,'Use a stronger material.'],
- ['Thickest plate',Math.max(d.s[0],d.hp[0])==d.s[0]?d.s[1]+' in, shell':d.hp[1]+' in, heads','at most 3 in, the end of the plate table',Math.max(d.s[0],d.hp[0])<=3,(d.s[0]>3?'':d.el?'':'Choose elliptical heads, which are thinner. ')+(d.s[0]>3||d.el?`Use a stronger steel under "Your own stress"${v.bE<1?', a weld efficiency of 1 (every weld X-rayed)':''}${d.D>Dg?', a shorter holding time':''}, or two smaller drums. A maker can also build a wall this thick from forged rings.`:'')],
+ ['Thickest plate',Math.max(d.s[0],d.hp[0])==d.s[0]?d.s[1]+' in, shell':d.hp[1]+' in, heads','at most 3 in, the end of the plate table',Math.max(d.s[0],d.hp[0])<=3,(d.s[0]>3?'':d.el?'':'Choose elliptical heads, which are thinner. ')+(d.s[0]>3||d.el?`Use a stronger steel under "Your own stress"${v.bE<1?', a weld efficiency of 1 (every weld X-rayed)':''}${(hz?d.Dl>d.Dg:d.D>Dg)?', a shorter holding time':''}, or two smaller drums. A maker can also build a wall this thick from forged rings.`:'')],
  ...(v.bm=='cs'&&v.bT<-29?[['Cold metal',g(v.bT)+' °C','at least −29 °C for plain carbon steel',false,'Carbon steel turns brittle in the cold. Choose stainless, or a low-temperature steel under "Your own stress".']]:[]),
  ['Calculation closes',eb<1e-6?'Yes':'No','feed split, and volumes in the drum',eb<1e-6,'Do not use this result.']],no=ck.filter(c=>!c[3]);
  $('bchecks').innerHTML=checks(ck);
@@ -2357,35 +2393,40 @@ function bshow(){
  {const b=q.fl?F.L.filter((c,i)=>F.kg[i]>.001*F.m&&c[7]&&pvbad(BI.get(c[0]))):[];if(b.length)w.push(`${cap1(nm(b.map(c=>c[0])))}: ${PVB}`)}
  {const b=q.fl?F.L.filter((c,i)=>F.kg[i]>.05*F.m&&Math.abs(q.T-c[3])<10):[];if(b.length)w.push(`${cap1(nm(b.map(c=>c[0])))} is within 10 °C of its critical temperature (${f(b[0][3]-273.15,1)} °C). The split jumps there, so take the liquid amounts from a process simulator.`)}
  if(q.gd.length)w.push(`${cap1(nm(q.gd))}: counted as gas dissolved in the liquid. Its mass is in the liquid flow, and it is left out of the liquid density.`);
- {const x=q.L.L,wa=x.find(c=>c.n=='Water'),oil=x.filter(c=>c.w>.01&&(c.n=='Triethylamine'||/^C\d*H\d*$/.test(c.r[1])));if(wa&&wa.w>.01&&oil.length)w.push(`Water and ${nm(oil.map(c=>c.n))} can form two liquid layers. This drum only parts gas from liquid. Two layers need more holding time to separate, and Raoult's law does not see them.`)}
+ {const x=q.L.L,wa=x.find(c=>c.n=='Water'),oil=x.filter(c=>c.w>.01&&(c.n=='Triethylamine'||/^C\d*H\d*$/.test(c.r[1])));if(wa&&wa.w>.01&&oil.length)w.push(`Water and ${nm(oil.map(c=>c.n))} can form two liquid layers. This drum only parts gas from liquid. Two layers need more holding time to separate, and Raoult's law does not see them.${hz?' A horizontal drum then gets a boot at the bottom for the water, which is not sized here.':''}`)}
  if(pf.length)w.push(`${cap1(nm(pf.map(c=>c[0])))}: the Yaws vapour pressure equation does not reach this temperature, so the split is uncertain.`);
  if(up)w.push(`${g(v.bt)} min of liquid is only ${d.h0*IN<.1?f(d.h0*25.4,1)+' mm':f(d.h0*IN)+' m'} deep, which gives a drum of ${f(d.r0)} diameters. The shell is made 3 diameters tall, so there is room for up to ${f(d.t,d.t<1000?1:0)} min. The wall is designed for a level that high.`);
- if(v.bt<5||v.bt>20)w.push('Walas gives 5 to 20 min for the holding time. Check that your value is meant.');
- if(d.X<.006)w.push(`The separation factor is ${nc(d.X.toPrecision(2))}, below the start of the chart at 0,006. The chart's first value is used, and the real limit may be lower. Treat the diameter as the smallest one to consider.`);
- if(d.un<d.n0)w.push(`The inlet velocity is below the usual lower limit of ${f(d.n0,1)} m/s. This is safe, but the nozzle is larger than needed.`);
+ if(ac?v.bt<5:v.bt<5||v.bt>20)w.push(ac?'Walas gives 5 min, with the drum half full, for a reflux drum. Your time is shorter, so a pump may run dry sooner when the condenser stops.':'Walas gives 5 to 10 min for the holding time, and 10 min ahead of a compressor. Check that your value is meant.');
+ if(ac&&q.fl&&gas&&q.WV<.02*F.m)w.push(`Only ${f(q.WV/F.m*100,q.WV<.001*F.m?3:1)}% of the feed is gas here. If the condenser is meant to condense everything, the drum is a little too warm or its pressure a little too low.`);
+ if(!hz&&d.X<.006)w.push(`The separation factor is ${nc(d.X.toPrecision(2))}, below the start of the chart at 0,006. The chart's first value is used, and the real limit may be lower. Treat the diameter as the smallest one to consider.`);
+ if(gas&&d.un<d.n0)w.push(`The inlet velocity is below the usual lower limit of ${f(d.n0,1)} m/s. This is safe, but the nozzle is larger than needed.`);
  if(d.vc)w.push(`This drum is under vacuum, so the shell is also checked against the outside air: ${d.vc.s[0]>d.s0[0]?`${d.vc.s[1]} in instead of the ${d.s0[1]} in that inside pressure needs`:`the ${d.s[1]} in plate is enough`}. Rings around the shell can make it thinner.`);
  {const need=jWM.find(w=>d.D<=w[0])[1];if(d.s[0]<need-1e-9)w.push(`Pressure needs only ${d.s[1]} in of shell plate. Walas advises at least ${plate(need)[1]} in for a drum this wide, so that it stays stiff.`)}
  if(bother())w.push(bother());
- {const a=q.l[F.L.findIndex(c=>c[0]=='Water')]>0?F.L.filter((c,i)=>/^(Hydrogen chloride|Ammonia|Sulfur dioxide|Hydrogen bromide|Hydrogen fluoride)$/.test(c[0])&&F.y[i]>0).map(c=>low(c[0])):[];if(q.fl&&a.length)w.push(`${cap1(jx(a))} ${a.length>1?'dissolve':'dissolves'} in water far better than Raoult's law says, so the liquid holds more of it than shown. Take the split from a process simulator.`)}
+ {const a=q.l[F.L.findIndex(c=>c[0]=='Water')]>0?F.L.filter((c,i)=>/^(Hydrogen chloride|Ammonia|Sulfur dioxide|Hydrogen bromide|Hydrogen fluoride)$/.test(c[0])&&F.y[i]>0).map(c=>low(c[0])):[];if(q.fl&&gas&&a.length)w.push(`${cap1(jx(a))} ${a.length>1?'dissolve':'dissolves'} in water far better than Raoult's law says, so the liquid holds more of it than shown. Take the split from a process simulator.`)}
  if(v.bm=='cs'&&wetc.length)w.push(`Water with ${jx(wetc)} is acid and eats carbon steel slowly. Compare stainless 304 or 316, or give more corrosion allowance.`);
  if(v.bm=='cs'&&v.bT<20&&v.bT>=-29&&Math.max(d.s[0],d.hp[0])>.5)w.push('This steel is thicker than 1/2 in and cold. Thick carbon steel can turn brittle well above −29 °C, so check the impact test rule in ASME Section VIII, UCS-66.');
- {const a=pairs(F.L.map((c,i)=>[c[0],q.g[i]/c[2]/(F.n*(q.fl?q.fl.V:1))]));if(a.length)w.push(`${cap1(jx(a))} ${a.length>1?'form':'forms'} pairs of molecules in the vapour, which the page does not count, so the real gas is heavier and more of the acid may stay in it. Take the split from a process simulator.`)}
+ {const a=gas?pairs(F.L.map((c,i)=>[c[0],q.g[i]/c[2]/(F.n*(q.fl?q.fl.V:1))])):[];if(a.length)w.push(`${cap1(jx(a))} ${a.length>1?'form':'forms'} pairs of molecules in the vapour, which the page does not count, so the real gas is heavier and more of the acid may stay in it. Take the split from a process simulator.`)}
  if(v.bm=='cs'&&v.bT>200&&F.L.some((c,i)=>c[0]=='Hydrogen'&&q.g[i]>0))w.push('Hot hydrogen can damage carbon steel. Check the steel against the curves in API 941.');
- if(v.brv===undefined&&q.z.Z<.6)w.push(`Z is ${f(q.z.Z)}. The gas is close to condensing, so its density is uncertain.`);
+ if(gas&&v.brv===undefined&&q.z.Z<.6)w.push(`Z is ${f(q.z.Z)}. The gas is close to condensing, so its density is uncertain.`);
  if(out.length)w.push(`${cap1(nm(out.map(c=>c.n)))}: the density equation does not reach this temperature. Enter your own density under More settings.`);
  $('bmsg').innerHTML=w.map(t=>`<li>${t}</li>`).join('');$('bch').textContent=no.length?`${no.length} of ${ck.length} checks fail`:okT(ck)+(w.length?', but read the note'+(w.length>1?'s':'')+' below':'');
  const kq=x=>f(x,x<100?2:1);
- $('bspn').textContent=q.fl?`Raoult's law at the drum conditions. ${f(q.fl.V*100,1)}% of the moles stay gas.`:'Your own liquid amounts. The rest of the feed is gas.';
+ $('bspn').textContent=!gas?v.o?'Your own liquid amounts. Nothing is left as gas.':'The whole feed stays liquid at the drum conditions, so the drum only holds it.':q.fl?`Raoult's law at the drum conditions. ${f(q.fl.V*100,1)}% of the moles stay gas.`:'Your own liquid amounts. The rest of the feed is gas.';
  $('bsplit').innerHTML='<thead><tr><th>Component</th><th>Feed, kg/h</th><th>Gas, kg/h</th><th>Liquid, kg/h</th><th>Becomes liquid</th></tr></thead><tbody>'+F.L.map((c,i)=>`<tr><td>${c[0]}</td><td>${kq(F.kg[i])}</td><td>${kq(q.g[i])}</td><td>${kq(q.l[i])}</td><td>${f(q.l[i]/F.kg[i]*100,1)}%</td></tr>`).join('')+`<tr class="sel"><td>Total</td><td>${kq(F.m)}</td><td>${kq(q.WV)}</td><td>${kq(q.WL)}</td><td>${f(q.WL/F.m*100,1)}%</td></tr></tbody>`;
- $('bopt').innerHTML='<thead><tr><th>Diameter, in</th><th>Gas, m/s</th><th>Highest level, m</th><th>Room for, min</th><th>Height / diameter</th><th>Shell / head, in</th><th>Weight, kg</th><th></th></tr></thead><tbody>'+(l=>l.includes(d.D)?l:d.D<l[0]?[d.D,...l]:[...l,d.D])([0,1,2,3,4].map(i=>Math.max(d0,d.Da-12)+6*i)).map(D=>{const e=drum({...v,bD:D},{q});return e.m?`<tr class="${D==d.D?'sel':''}"><td>${D}${D==d.Da?' (auto)':''}</td><td>${f(e.u)}</td><td>${f(e.h*IN)}</td><td>${f(e.t,e.t<1000?1:0)}</td><td>${f(e.ra)}${e.ra>5+1e-9?' too tall':''}</td><td>${e.s[1]} / ${e.hp[1]}</td><td>${f(e.m,0)}</td><td><button type="button" data-d="${D}" aria-label="Use ${D} in diameter">Use</button></td></tr>`:''}).join('')+'</tbody>';
+ const use=(k,x,t)=>`<button type="button" data-${k}="${x}" aria-label="${t}">Use</button>`,pl=e=>`${e.s[1]} / ${e.hp[1]}`;
+ {const o=gas?[drum({...v,bD:undefined},{q}),drumh({...v,bD:undefined},{q})]:[];$('bcmps').hidden=!(o[0]?.m&&o[1]?.m);if(!$('bcmps').hidden)$('bcmp').innerHTML='<thead><tr><th>Position</th><th>Diameter, in</th><th>Height / length, m</th><th>Room for, min</th><th>Shell / head, in</th><th>Weight, kg</th><th></th></tr></thead><tbody>'+o.map((e,i)=>`<tr class="${(i==1)==hz?'sel':''}"><td>${i?'Horizontal, half full':'Vertical'}${!i&&e.X>5?'<br><small>too much liquid for the chart</small>':''}</td><td>${g(e.D)}</td><td>${f(e.HT)}</td><td>${f(e.t,e.t<1000?1:0)}</td><td>${pl(e)}</td><td>${f(e.m,0)}</td><td>${use('o','vh'[i],i?'Use the horizontal drum':'Use the vertical drum')}</td></tr>`).join('')+'</tbody>'}
+ if(!hz)$('bopt').innerHTML='<thead><tr><th>Diameter, in</th><th>Gas, m/s</th><th>Highest level, m</th><th>Room for, min</th><th>Height / diameter</th><th>Shell / head, in</th><th>Weight, kg</th><th></th></tr></thead><tbody>'+(l=>l.includes(d.D)?l:d.D<l[0]?[d.D,...l]:[...l,d.D])([0,1,2,3,4].map(i=>Math.max(d0,d.Da-12)+6*i)).map(D=>{const e=drum({...v,bD:D},{q});return e.m?`<tr class="${D==d.D?'sel':''}"><td>${D}${D==d.Da?' (auto)':''}</td><td>${f(e.u)}</td><td>${f(e.h*IN)}</td><td>${f(e.t,e.t<1000?1:0)}</td><td>${f(e.ra)}${e.ra>5+1e-9?' too tall':''}</td><td>${pl(e)}</td><td>${f(e.m,0)}</td><td>${use('d',D,`Use ${D} in diameter`)}</td></tr>`:''}).join('')+'</tbody>';
+ else $('bopt').innerHTML=`<thead><tr><th>Diameter, in</th>${gas?'<th>Gas stays / needs, s</th>':''}<th>Shell, m</th><th>Room for, min</th><th>Length / diameter</th><th>Shell / head, in</th><th>Weight, kg</th><th></th></tr></thead><tbody>`+[...new Set([...[-12,-6,0,6,12].map(x=>d.Da+x).filter(D=>D>=d.Dn),d.D])].sort((a,b)=>a-b).map(D=>{const e=drumh({...v,bD:D},{q});return e?.m?`<tr class="${D==d.D?'sel':''}"><td>${g(D)}${D==d.Da?' (auto)':''}</td>${gas?`<td>${f(e.tg,e.tg<100?1:0)} / ${f(e.td,1)}</td>`:''}<td>${f(e.H*IN)}</td><td>${f(e.t,e.t<1000?1:0)}</td><td>${f(e.ra)}${e.ra>5+1e-9?' too long':''}</td><td>${pl(e)}</td><td>${f(e.m,0)}</td><td>${use('d',D,`Use ${g(D)} in diameter`)}</td></tr>`:''}).join('')+'</tbody>';
+ $('bzv').hidden=hz;$('bzh').hidden=!hz;
  $('bprop').innerHTML='<thead><tr><th>Component</th><th>MW</th><th>Tc, K</th><th>Pc, bar</th><th>ω</th><th>Vapour pressure, bar</th><th>Liquid density, kg/m³</th></tr></thead><tbody>'+F.L.map((c,i)=>{const l=used.find(z=>z.n==c[0]);return`<tr><td>${c[0]}</td><td>${g(c[2])}</td><td>${g(c[3])}</td><td>${g(c[4])}</td><td>${g(c[5])}</td><td>${q.T<c[3]?c[7]?f(vap(c,q.T),4):'Not in Yaws':'Gas at any pressure'}</td><td>${l&&l.rho>0?f(l.rho,1)+(l.pf[0]?' (Perry)':l.own[0]?' (yours)':''):''}</td></tr>`}).join('')+'</tbody>';
  bsteps1();bdraw();RPT['knock-out-drum']?.show();
 }
 function bsteps1(){
- const{v,d}=bl,q=d.q,n=NPS[d.k][0],up=d.h>d.h0+1e-9,used=q.L.L.filter(c=>c.rho>0),d0=Math.max(12,Math.ceil(d.Dm/6-1e-9)*6),F=q.F,ty=c=>/^[A-Z][A-Za-z0-9]{0,11}$/.test(c[1])?`\\mathrm{${c[1].replace(/(\d+)/g,'_{$1}')}}`:'\\text{'+c[0]+'}';
+ const{v,d}=bl,q=d.q,hz=!!d.hz,gas=!q.none,LH=rw(hz?'L':'H'),n=NPS[d.k][0],up=!hz&&d.h>d.h0+1e-9,used=q.L.L.filter(c=>c.rho>0),d0=Math.max(12,Math.ceil(d.Dm/6-1e-9)*6),F=q.F,ty=c=>/^[A-Z][A-Za-z0-9]{0,11}$/.test(c[1])?`\\mathrm{${c[1].replace(/(\d+)/g,'_{$1}')}}`:'\\text{'+c[0]+'}';
  const ft=.3048,lb=16.01846;
  $('bsteps').innerHTML=[
- li('Gas and liquid in the feed',q.fl?"Raoult's law at the drum pressure and temperature. A compound above its critical temperature stays gas. z, x and y are mole fractions in the feed, liquid and gas, and V is the share of the moles that stays gas.":'Your own liquid amounts. The rest of each compound is gas.',(q.fl?M`
+ gas?li('Gas and liquid in the feed',q.fl?"Raoult's law at the drum pressure and temperature. A compound above its critical temperature stays gas. z, x and y are mole fractions in the feed, liquid and gas, and V is the share of the moles that stays gas.":'Your own liquid amounts. The rest of each compound is gas.',(q.fl?M`
 K_i = \frac{P^{\text{sat}}_i}{P}
 0 = \sum_i \frac{z_i\,(K_i - 1)}{1 + V(K_i - 1)}
 V = ${f(q.fl.V,5)}
@@ -2393,15 +2434,81 @@ x_i = \frac{z_i}{1 + V(K_i - 1)} \quad y_i = K_i\,x_i
 `:'')+`<div class="scroll"><table class="n" style="font:14px Inter,sans-serif"><thead><tr><th></th><th>Feed, kmol/h</th><th>z</th>${q.fl?'<th>Vapour pressure, bar</th><th>K</th>':''}<th>x, liquid</th><th>y, gas</th></tr></thead><tbody>${F.L.map((c,i)=>{const nl=q.l.reduce((s,a,j)=>s+a/F.L[j][2],0),nv=q.g.reduce((s,a,j)=>s+a/F.L[j][2],0),K=q.fl?.K[i];return`<tr><td>${c[0]}</td><td>${f(F.kg[i]/c[2],3)}</td><td>${f(F.y[i],4)}</td>${q.fl?`<td>${K>1e8?'gas':f(K*v.bP,K*v.bP<.1?5:3)}</td><td>${K>1e8?'gas':K<.001?PV(K).replace(/-/g,'−'):f(K,4)}</td>`:''}<td>${f(q.l[i]/c[2]/nl,4)}</td><td>${f(q.g[i]/c[2]/nv,4)}</td></tr>`}).join('')}</tbody></table></div>`+M`
 W_V = ${f(q.WV,1)}\U{kg/h}
 W_L = ${f(q.WL,1)}\U{kg/h}
-`,`${f(q.WV,1)} kg/h of gas and ${f(q.WL,1)} kg/h of liquid`),
- li('Densities',`${v.brl?'Liquid: your own value.':'Liquid from Yaws, or Perry where Yaws has none, mixed by volume. w is the mass fraction.'} ${v.brv?'Gas: your own value.':"Gas from the Peng-Robinson Z, with the critical constants averaged by mole fraction (Kay's rule). M is the molar mass, R is 8,314 kJ/(kmol·K)."}`,M`
+`,`${f(q.WV,1)} kg/h of gas and ${f(q.WL,1)} kg/h of liquid`):li('The whole feed is liquid',q.fl?'At the drum pressure and temperature the vapour pressures together are lower than the pressure, so nothing boils. z is the mole fraction.':'Your own liquid amounts take in the whole feed.',(q.fl?M`
+K_i = \frac{P^{\text{sat}}_i}{P}
+\sum_i z_i\,K_i = ${f(F.y.reduce((a,z,i)=>a+z*q.fl.K[i],0),4)} \le 1
+`:'')+M`
+W_L = ${f(q.WL,1)}\U{kg/h}
+`,`${f(q.WL,1)} kg/h of liquid and no gas`),
+ gas?li('Densities',`${v.brl?'Liquid: your own value.':'Liquid from Yaws, or Perry where Yaws has none, mixed by volume. w is the mass fraction.'} ${v.brv?'Gas: your own value.':"Gas from the Peng-Robinson Z, with the critical constants averaged by mole fraction (Kay's rule). M is the molar mass, R is 8,314 kJ/(kmol·K)."}`,M`
 ${rw(v.brl?'\\rho_L = '+tn(f(q.rL,1))+'\\U{kg/m^3}':'\\frac{1}{\\rho_L} = \\sum_i \\frac{w_i}{\\rho_i}')}
 `+(used.length&&!v.brl?Mr([`\\frac{1}{\\rho_L} = ${used.map((c,i)=>(i?'&+ ':'')+`\\frac{${tn(f(c.w,4))}}{${tn(f(c.rho,1))}}`).join(' ')} = \\frac{1}{${tn(f(q.rL,1))}}`]):'')+M`
 ${rw(v.brv===undefined?`T_c = ${tn(f(q.x.Tc,1))}\\U{K} \\quad P_c = ${tn(f(q.x.Pc,2))}\\U{bar} \\quad \\omega = ${tn(f(q.x.w,4))}`:'')}
 ${rw(v.brv===undefined?`Z = ${tn(f(q.z.Z,4))}`:'')}
 ${rw(v.brv===undefined?'\\rho_V = \\frac{P\\,M}{Z\\,R\\,T}':'\\rho_V = '+tn(f(q.rV,3))+'\\U{kg/m^3}')}
 ${rw(v.brv===undefined?`\\rho_V = \\frac{${tn(f(v.bP,3))} \\times 100 \\times ${tn(f(q.x.MW,3))}}{${tn(f(q.z.Z,4))} \\times 8.314 \\times ${tn(f(q.T))}} = ${tn(f(q.rV,3))}\\U{kg/m^3}`:'')}
-`,`${Mi`\rho_L`} = ${f(q.rL,1)} kg/m³${v.brl?' (yours)':''}, ${Mi`\rho_V`} = ${f(q.rV,3)} kg/m³${v.brv?' (yours)':''}.${q.L.L.some(c=>c.n=='Water'&&c.w>.05)&&!v.brl?' The Yaws density equation reads 2 to 3% high for water.':''}`),
+`,`${Mi`\rho_L`} = ${f(q.rL,1)} kg/m³${v.brl?' (yours)':''}, ${Mi`\rho_V`} = ${f(q.rV,3)} kg/m³${v.brv?' (yours)':''}.${q.L.L.some(c=>c.n=='Water'&&c.w>.05)&&!v.brl?' The Yaws density equation reads 2 to 3% high for water.':''}`):li('Density',v.brl?'Your own value.':'From Yaws, or Perry where Yaws has none, mixed by volume. w is the mass fraction.',M`
+${rw(v.brl?'\\rho_L = '+tn(f(q.rL,1))+'\\U{kg/m^3}':'\\frac{1}{\\rho_L} = \\sum_i \\frac{w_i}{\\rho_i}')}
+`+(used.length&&!v.brl?Mr([`\\frac{1}{\\rho_L} = ${used.map((c,i)=>(i?'&+ ':'')+`\\frac{${tn(f(c.w,4))}}{${tn(f(c.rho,1))}}`).join(' ')} = \\frac{1}{${tn(f(q.rL,1))}}`]):''),`${Mi`\rho_L`} = ${f(q.rL,1)} kg/m³${v.brl?' (yours)':''}.`),
+ ...(hz?[
+ ...(gas?[li('Falling droplets','How fast a droplet falls through the gas. Without a demister pad the page counts on 15% of that speed. Sinnott, section 10.9.',M`
+u_t = 0.07\sqrt{\frac{\rho_L - \rho_V}{\rho_V}}
+u_t = 0.07\sqrt{\frac{${f(q.rL,1)} - ${f(q.rV,3)}}{${f(q.rV,3)}}} = ${f(d.ut,4)}\U{m/s}
+`+M`
+u_a = 0.15\,u_t
+u_a = 0.15 \times ${f(d.ut,4)} = ${f(d.ua,5)}\U{m/s}
+`,`Droplets fall at ${f(d.ua,4)} m/s`),
+ li('Diameter for the gas',`The drum is half full, so a droplet falls at most D/2 and the gas has half of the cross-section. The gas must stay at least as long as the droplet falls. r is the length over the diameter, ${v.brr?'your own value':`${g(d.r)} at ${f(v.bP,1)} bar (Sinnott: 3 up to 20 bar, 4 up to 35 bar, 5 above)`}.`,M`
+Q_V = \frac{W_V}{3600\,\rho_V}
+Q_V = \frac{${f(q.WV,1)}}{3600 \times ${f(q.rV,3)}} = ${f(d.QV,5)}\U{m^3/s}
+`+M`
+\frac{D/2}{u_a} = \frac{r\,D}{u_V}, \quad u_V = \frac{8\,Q_V}{\pi\,D^2}
+D_V = \sqrt{\frac{4\,Q_V}{\pi\,r\,u_a}}
+D_V = \sqrt{\frac{4 \times ${f(d.QV,5)}}{\pi \times ${g(d.r)} \times ${f(d.ua,5)}}} = ${f(d.Dg*IN,3)}\U{m}
+`,`The gas needs ${f(d.Dg*IN,3)} m = ${f(d.Dg,1)} in`)]:[]),
+ li('Diameter for the liquid',`The lower half must hold the liquid for the holding time.${gas?'':` r is the length over the diameter, ${v.brr?'your own value':`${g(d.r)} at ${f(v.bP,1)} bar (Sinnott: 3 up to 20 bar, 4 up to 35 bar, 5 above)`}.`}`,M`
+Q_L = \frac{W_L}{3600\,\rho_L}
+Q_L = \frac{${f(q.WL,q.WL<100?3:1)}}{3600 \times ${f(q.rL,1)}} = ${s4(d.QL)}\U{m^3/s}
+V_L = 60\,Q_L\,t
+V_L = 60 \times ${s4(d.QL)} \times ${g(v.bt)} = ${s4(d.V)}\U{m^3}
+`+M`
+V_L = \frac{1}{2}\,\frac{\pi}{4}\,D^2\,(r\,D)
+D_L = \sqrt[3]{\frac{8\,V_L}{\pi\,r}}
+D_L = \sqrt[3]{\frac{8 \times ${s4(d.V)}}{\pi \times ${g(d.r)}}} = ${f(d.Dl*IN,3)}\U{m}
+`,`The liquid needs ${f(d.Dl*IN,3)} m = ${f(d.Dl,1)} in`),
+ li('Size',`${v.bD?'Your own diameter.':`${gas?'The larger of the two':'This diameter'}, rounded up to the next 6 in and at least ${d.Dn} in.`} The length is r diameters${d.H>d.r*d.D*(1+1e-9)?`, made longer here because ${d.Lg>d.Ll?'the gas':'the liquid'} needs it`:''}.`,M`
+D = ${g(d.D)}\U{in} = ${f(d.D*IN,3)}\U{m}
+L = ${f(d.H*IN,3)}\U{m} = ${f(d.H,1)}\U{in}
+`+(gas?M`
+t_V = \frac{L}{u_V} = \frac{\pi\,D^2 L}{8\,Q_V}
+t_V = \frac{\pi \times ${f(d.D*IN,3)}^2 \times ${f(d.H*IN,3)}}{8 \times ${f(d.QV,5)}} = ${f(d.tg,1)}\U{s}
+t_{\text{fall}} = \frac{D/2}{u_a}
+t_{\text{fall}} = \frac{${f(d.D*IN/2,4)}}{${f(d.ua,5)}} = ${f(d.td,1)}\U{s}
+`:'')+M`
+t_L = \frac{\pi\,D^2 L}{8 \times 60\,Q_L}
+t_L = \frac{\pi \times ${f(d.D*IN,3)}^2 \times ${f(d.H*IN,3)}}{480 \times ${s4(d.QL)}} = ${f(d.t,d.t<1000?1:0)}\U{min}
+`,`${f(d.D*IN,3)} m wide and ${f(d.H*IN,3)} m long between the heads. ${gas?`The gas stays ${f(d.tg,1)} s and droplets need ${f(d.td,1)} s. `:''}Half full, it holds the liquid for ${f(d.t,d.t<1000?1:0)} min.`),
+ ...(gas?[
+ li('Inlet nozzle','The mixture must enter fast enough to flow well, and slowly enough not to break up the liquid.',M`
+\rho_{\text{mix}} = \frac{W_L + W_V}{\dfrac{W_L}{\rho_L} + \dfrac{W_V}{\rho_V}}
+\rho_{\text{mix}} = \frac{${f(q.WL,1)} + ${f(q.WV,1)}}{\dfrac{${f(q.WL,1)}}{${f(q.rL,1)}} + \dfrac{${f(q.WV,1)}}{${f(q.rV,3)}}} = ${f(d.rm,3)}\U{kg/m^3} = ${f(d.rm/lb,4)}\U{lb/ft^3}
+`+M`
+u_{\text{low}} = \frac{60}{\sqrt{\rho_{\text{mix}}}}
+u_{\text{low}} = \frac{60}{\sqrt{${f(d.rm/lb,4)}}}\U{ft/s} = ${f(d.n0,1)}\U{m/s}
+u_{\text{high}} = \frac{100}{\sqrt{\rho_{\text{mix}}}}
+u_{\text{high}} = \frac{100}{\sqrt{${f(d.rm/lb,4)}}}\U{ft/s} = ${f(d.n1,1)}\U{m/s}
+`+M`
+d = \sqrt{\frac{4\,(Q_V + Q_L)}{\pi\,u}}
+d = ${f(d.lo,2)} \text{ to } ${f(d.big,2)}\U{in}
+`+M`
+u = \frac{4\,(Q_V + Q_L)}{\pi\,d^2}
+u = \frac{4 \times (${f(d.QV,5)} + ${s4(d.QL)})}{\pi \times ${f(NPS[d.k][1]*IN,4)}^2} = ${f(d.un,2)}\U{m/s}
+`,`${n} in pipe, inside ${g(NPS[d.k][1])} in, outside ${g(NOD[d.k])} in. The mixture enters at ${f(d.un,1)} m/s.`)]:[li('Inlet nozzle','The liquid runs down from the condenser by itself, so the pipe is as wide as one to a pump. Walas: at most 1,3 + d/6 ft/s, with d in inches.',M`
+u = \frac{4\,Q_L}{\pi\,d^2}
+u = \frac{4 \times ${s4(d.QL)}}{\pi \times ${f(NPS[d.k][1]*IN,4)}^2} = ${f(d.un,2)}\U{m/s}
+u_{\max} = 0.3048\left(1.3 + \frac{${g(NPS[d.k][1])}}{6}\right) = ${f(d.n1,2)}\U{m/s}
+`,`${n} in pipe, inside ${g(NPS[d.k][1])} in. The liquid enters at ${f(d.un,2)} m/s.`)])
+ ]:[
  li('Separation factor',`Compares the liquid load with the gas load.${d.X<.006?' It is below the chart, so 0,006 is used in the next step.':d.X>5?' It is above the chart, so 5 is used in the next step.':''}`,M`
 X = \frac{W_L}{W_V}\sqrt{\frac{\rho_V}{\rho_L}}
 X = \frac{${f(q.WL,q.WL<100?3:1)}}{${f(q.WV,q.WV<100?3:1)}}\sqrt{\frac{${f(q.rV,3)}}{${f(q.rL,1)}}} = ${f(d.X,5)}
@@ -2454,9 +2561,10 @@ H_L = \frac{4 \times ${s4(d.V)}}{\pi \times ${f(d.D*IN,3)}^2} = ${s4(d.h0*IN)}\U
 `+(up?M`
 \frac{H}{D} = \frac{${f(d.hv,1)} + ${f(d.hc,1)} + ${f(d.h0,1)}}{${g(d.D)}} = ${f(d.r0)} < 3, \text{ so the shell gets 3 diameters}
 H_L = 3D - ${f(d.hv,1)} - ${f(d.hc,1)} = ${f(d.h,1)}\U{in}
-`:''),`Shell ${f(d.H,1)} in = ${f(d.H*IN,2)} m, height / diameter ${f(d.ra)}, ${up?'room for':'liquid held'} ${f(d.t,d.t<1000?1:0)} min`),
+`:''),`Shell ${f(d.H,1)} in = ${f(d.H*IN,2)} m, height / diameter ${f(d.ra)}, ${up?'room for':'liquid held'} ${f(d.t,d.t<1000?1:0)} min`)
+ ]),
  li('Vessel volume',d.el?'The shell, with a straight part of 2,5 in on each head, and two elliptical heads.':'The shell, with a straight part of 2,5 in on each head, and two dished heads. 0,081 is worked out from the shape of the head under Empty weight.',M`
-V_{\text{shell}} = \frac{\pi}{4}\,D^2\,(H + 2 \times 2.5\U{in})
+V_{\text{shell}} = \frac{\pi}{4}\,D^2\,(${LH} + 2 \times 2.5\U{in})
 V_{\text{shell}} = \frac{\pi}{4} \times ${f(d.D*IN,4)}^2 \times ${f((d.H+5)*IN,3)} = ${f(d.vs,3)}\U{m^3}
 `+M`
 V_{\text{heads}} = 2 \times ${rw(d.el?'\\frac{\\pi}{24}':'0.081')}\,D^3
@@ -2466,7 +2574,7 @@ V_{\text{heads}} = 2 \times ${rw(d.el?'\\frac{\\pi}{24}':'0.081')} \times ${f(d.
 T_{\text{design}} = ${g(v.bT)} + 28 = ${g(+(v.bT+28).toFixed(2))}\C = ${f((v.bT+28)*1.8+32,0)}\F
 f = ${f(v.bf,1)}\U{MPa} = ${f(d.S,0)}\U{psi}
 `,`f = ${f(d.S,0)} psi. ${bl.mat}, weld efficiency E = ${g(v.bE)}, corrosion allowance C = ${g(v.bC)} mm = ${f(d.Cc,3)} in.`),
- li('Shell thickness','ASME Section VIII, Division 1, for a cylinder. r is the inside radius. The next standard plate is chosen.',M`
+ li('Shell thickness','ASME Section VIII, Division 1, for a cylinder. r is the inside radius and H<sub>L</sub> the liquid level. The next standard plate is chosen.',M`
 P_L = \frac{\rho_L\,g\,H_L}{100000}
 P_L = \frac{${f(q.rL,1)} \times 9.80665 \times ${f(d.h*IN,d.h*IN<.1?5:3)}}{100000} = ${f(d.Pl,d.Pl<.01?6:4)}\U{bar}
 `+M`
@@ -2488,7 +2596,7 @@ t = \frac{${f(d.p,2)} \times ${g(d.D)}}{2 \times ${f(d.S,0)} \times ${g(v.bE)} -
 t = \frac{0.885\,P\,r_c}{f\,E - 0.1\,P} + C
 t = \frac{0.885 \times ${f(d.p,2)} \times ${f(d.OD,3)}}{${f(d.S,0)} \times ${g(v.bE)} - 0.1 \times ${f(d.p,2)}} + ${f(d.Cc,3)} = ${f(d.th,4)}\U{in}
 `,`t = ${f(d.th,4)} in. ${d.vc&&d.hp[0]>plate(d.th)[0]?'The outside air needs more, by P = 0,0625 E (t/R)² for a dome. ':''}Plate: ${d.hp[1]} in (${f(d.hp[0]*25.4,1)} mm).`),
- li('Head height',d.el?'A quarter of the outside diameter, a straight part and the plate.':'From the geometry of the dish. icr is the corner radius, b the depth of the dish and OA the whole head.',(d.el?M`
+ li('Depth of a head',d.el?'A quarter of the outside diameter, a straight part and the plate.':'From the geometry of the dish. icr is the corner radius, b the depth of the dish and OA the whole head.',(d.el?M`
 b = \frac{OD}{4}
 b = \frac{${f(d.OD,3)}}{4} = ${f(d.hd.b,2)}\U{in}
 `:M`
@@ -2501,8 +2609,8 @@ b = ${f(d.OD,3)} - \sqrt{${f(d.hd.BC,2)}^2 - ${f(d.hd.AB,2)}^2} = ${f(d.hd.b,2)}
 `)+M`
 OA = b + \text{straight flange} + t
 OA = ${f(d.hd.b,2)} + 2.5 + ${f(d.hp[0],4)} = ${f(d.hd.OA,2)}\U{in}
-H_{\text{total}} = H + 2\,OA
-H_{\text{total}} = ${f(d.H,1)} + 2 \times ${f(d.hd.OA,2)} = ${f(d.H+2*d.hd.OA,1)}\U{in} = ${f(d.HT,2)}\U{m}
+${LH}_{\text{total}} = ${LH} + 2\,OA
+${LH}_{\text{total}} = ${f(d.H,1)} + 2 \times ${f(d.hd.OA,2)} = ${f(d.H+2*d.hd.OA,1)}\U{in} = ${f(d.HT,2)}\U{m}
 `,`OA = ${f(d.hd.OA,2)} in = ${f(d.hd.OA*IN,3)} m. Whole drum ${f(d.HT,2)} m.`),
  li('Empty weight',d.el?'Steel at 7850 kg/m³. Nozzles, manhole, supports and internals are extra. The area of one head is 1,084 OD² plus its straight part.':'Steel at 7850 kg/m³. Nozzles, manhole, supports and internals are extra. The area of one head is the sum of its dish, corner and straight part. φ is the angle between the axis and the edge of the dish.',(d.el?M`
 S_{\text{head}} = 1.084\,OD^2 + \pi\,D \times 2.5
@@ -2513,7 +2621,7 @@ S_{\text{head}} = 1.084 \times ${f(d.OD,3)}^2 + \pi \times ${g(d.D)} \times 2.5 
 S_{\text{head}} = 2\pi\big[r_c^2\,(1-\cos\varphi) &+ icr\left(AB\left(\tfrac{\pi}{2}-\varphi\right) + icr\,\cos\varphi\right) &+ \tfrac{D}{2} \times 2.5\big]
 S_{\text{head}} = ${f(d.hd.S,0)}\U{in^2} = ${f(d.hd.S*IN*IN,3)}\U{m^2}
 `)+M`
-m_{\text{shell}} = \frac{\pi}{4}\left(OD^2 - ID^2\right) H\,\rho_{\text{steel}}
+m_{\text{shell}} = \frac{\pi}{4}\left(OD^2 - ID^2\right) ${LH}\,\rho_{\text{steel}}
 m_{\text{shell}} = \frac{\pi}{4}\left(${f(d.OD*IN,4)}^2 - ${f(d.D*IN,4)}^2\right) &\times ${f(d.H*IN,3)} \times 7850 = ${f(d.ms,0)}\U{kg}
 `+M`
 m_{\text{heads}} = 2\,S_{\text{head}}\,t\,\rho_{\text{steel}}
@@ -2523,7 +2631,7 @@ m_{\text{heads}} = 2 \times ${f(d.hd.S*IN*IN,3)} \times ${f(d.hp[0]*IN,5)} \time
 }
 const bobs=new ResizeObserver(()=>bdraw());bobs.observe($('bpic'));bobs.observe($('bzone'));
 function bdraw(){
- if(!bl)return;const{d}=bl,c='stroke="currentColor"';
+ if(!bl)return;const{d}=bl,c='stroke="currentColor"';if(d.hz)return bdrawh();
  {const s=$('bpic'),W=s.clientWidth,H=350;if(W){s.style.height=H+'px';
  const all=d.H+2*d.hd.OA,k=Math.min((H-34)/all,W*.36/d.D),w=d.D*k,x=W*.3-w/2,oa=d.hd.OA*k,y0=(H-20-all*k)/2+oa,y1=y0+d.H*k,yn=y0+d.hv*k,yl=y1-d.h*k,xr=x+w,no=Math.max(3,NOD[d.k]*k/2),lx=Math.min(xr+26,W*.56);
  const dim=(a,b,t)=>`<path d="M${xr+8} ${a}h8M${xr+8} ${b}h8M${xr+12} ${a}V${b}" ${c} fill="none"/><text x="${lx}" y="${(a+b)/2+4}">${t}</text>`;
@@ -2539,9 +2647,27 @@ function bdraw(){
  o+=`<circle cx="${px}" cy="${py}" r="8" fill="light-dark(#0a7a45,#7ff0b0)" stroke="var(--bg)" stroke-width="2"/><text x="${px+(r?-14:14)}" y="${py+(r?20:-10)}" text-anchor="${r?'end':'start'}" font-weight="600">Your drum</text><text x="${l}" y="${H-6}">Separation factor X</text><text x="${l+6}" y="24">K<tspan dy="3" font-size="10">v</tspan><tspan dy="-3">, ft/s</tspan></text>`;
  s.setAttribute('viewBox',`0 0 ${W} ${H}`);s.innerHTML=o}}
 }
+function bdrawh(){ // the horizontal drum, and the least diameter against the holding time
+ const{v,d}=bl,c='stroke="currentColor"';
+ {const s=$('bpic'),W=s.clientWidth;if(W){const all=d.H+2*d.hd.OA,k=Math.min((W-24)/all,190/d.D),h=d.D*k,H=Math.round(h+150),oa=d.hd.OA*k,L=d.H*k,x0=(W-all*k)/2+oa,x1=x0+L,y0=52,y1=y0+h,ym=y0+h/2,no=Math.max(3,NOD[d.k]*k/2),xi=x0+Math.max(L*.12,no+4),xo=x1-Math.max(L*.12,no+4);
+ const noz=(x,y,dy)=>`<rect x="${x-no}" y="${Math.min(y,y+dy)}" width="${2*no}" height="${Math.abs(dy)}" fill="var(--bg)" ${c} stroke-width="2"/>`,sad=x=>`<path d="M${x-10} ${y1-1}V${y1+14}H${x+10}V${y1-1}" fill="none" ${c} stroke-width="2"/>`,dim=(a,b,y,t)=>`<path d="M${a} ${y-4}v8M${b} ${y-4}v8M${a} ${y}H${b}" ${c} fill="none"/><text x="${(a+b)/2}" y="${y+17}" text-anchor="middle">${t}</text>`;
+ s.style.height=H+'px';s.setAttribute('viewBox',`0 0 ${W} ${H}`);
+ s.innerHTML=noz(xi,y0,-16)+(d.gas?noz(xo,y0,-16):'')+noz(xo,y1,16)+sad(x0+L*.3)+sad(x0+L*.62)
+ +`<path d="M${x0} ${y0}C${x0-oa*1.3} ${y0} ${x0-oa*1.3} ${y1} ${x0} ${y1}H${x1}C${x1+oa*1.3} ${y1} ${x1+oa*1.3} ${y0} ${x1} ${y0}Z" fill="var(--bg)" ${c} stroke-width="3"/><path d="M${x0-oa*.975} ${ym}C${x0-oa*.975} ${ym+h*.27} ${x0-oa*.65} ${y1-1.5} ${x0} ${y1-1.5}H${x1}C${x1+oa*.65} ${y1-1.5} ${x1+oa*.975} ${ym+h*.27} ${x1+oa*.975} ${ym}Z" fill="color-mix(in srgb,currentColor 24%,transparent)"/><path d="M${x0-oa*.975} ${ym}H${x1+oa*.975}" ${c} stroke-width="2"/>`
+ +`<text x="${xi}" y="${y0-22}" text-anchor="middle">${d.gas?'Feed':'From the condenser'}</text>${d.gas?`<text x="${xo}" y="${y0-22}" text-anchor="middle">Gas out</text>`:''}<text x="${xo+no+6}" y="${y1+15}">Liquid</text>`
+ +(h>70?`<text x="${(x0+x1)/2}" y="${ym-h*.2}" text-anchor="middle">${d.gas?'Gas':'Vapour space'}, ${f(d.h*IN)} m high</text><text x="${(x0+x1)/2}" y="${ym+h*.28}" text-anchor="middle">Liquid, ${f(d.h*IN)} m deep</text>`:'')+dim(x0,x1,y1+36,`Shell ${f(d.H*IN)} m, inside diameter ${f(d.D*IN)} m`)+`<text x="0" y="${H-6}">To scale</text>`}}
+ {const s=$('bzone'),W=s.clientWidth,H=330;if(W){const l=52,b=H-44,tm=Math.max(20,Math.ceil(v.bt*1.5/10)*10),Dl=t=>Math.cbrt(8*60*d.QL*t/(Math.PI*d.r)),least=t=>Math.max(d.Dg*IN,Dl(t)),top=Math.max(least(tm),d.D*IN)*1.12,st=[.05,.1,.2,.5,1,2,5].find(q=>top/q<=6)||10,X=t=>l+t/tm*(W-l-12),Y=y=>b-y/top*(b-14);let o='';
+ for(let y=0;y<=top;y+=st)o+=`<path d="M${l} ${Y(y)}H${W-12}" stroke="var(--line)"/><text x="${l-6}" y="${Y(y)+4}" text-anchor="end">${nc(+y.toFixed(2))}</text>`;
+ for(let i=0;i<=4;i++)o+=`<text x="${X(tm*i/4)}" y="${b+17}" text-anchor="middle">${nc(tm*i/4)}</text>`;
+ o+=`<path d="M${Array.from({length:81},(_,i)=>{const t=tm*i/80;return X(t).toFixed(1)+' '+Y(least(t)).toFixed(1)}).join('L')}" fill="none" ${c} stroke-width="3"/>`;
+ const px=X(Math.min(v.bt,tm)),py=Y(d.D*IN),e=px>W*.6;
+ o+=`<circle cx="${px}" cy="${py}" r="8" fill="light-dark(#0a7a45,#7ff0b0)" stroke="var(--bg)" stroke-width="2"/><text x="${px+(e?0:14)}" y="${py+24}" text-anchor="${e?'middle':'start'}" font-weight="600">Your drum</text><text x="${l}" y="${H-6}">Liquid holding time, min</text><text x="${l+6}" y="24">Inside diameter, m</text>`;
+ s.setAttribute('viewBox',`0 0 ${W} ${H}`);s.innerHTML=o}}
+}
 $('bsrc').innerHTML=[
 ['Example that opens first','6000 kg/h of CO₂, 150 of H₂ and 4060 of water, 8 bar, 40 °C','Made up for this page'],
-['Other examples','Two more','Made up for this page'],
+['Other examples','Four more','Made up for this page'],
+['Which position','Vertical for gas with some liquid, horizontal for a drum that mostly holds liquid','Walas, Chemical Process Equipment, rules of thumb. The page changes a knock-out drum to horizontal when X is above 5, the end of the chart'],
 ['Split into gas and liquid','Raoult\'s law, with the vapour pressure at the drum temperature','The same method as the gas cooler page. Compounds above their critical temperature stay gas'],
 ['Liquid and gas properties','Vapour pressure, liquid density and critical constants','Yaws handbook. For 17 liquids without a Yaws density, Perry\'s Handbook, 8th ed.'],
 ['<span data-m="K_v"></span> equation','X from 0,006 to 5','University of Oklahoma separator notes, for 5% liquid carry-over. The fluids library credits nearly the same fit to Blackwell (1984). The chart itself is Fig. 5-1 of Evans (1980) †'],
@@ -2549,8 +2675,14 @@ $('bsrc').innerHTML=[
 ['Inlet velocity rule','60 to 100 ft/s over <span data-m="\\sqrt{\\rho_{\\text{mix}}}"></span>, lb/ft³','Branan, Rules of Thumb for Chemical Engineers, as printed in the Blackmonk separator guide (73,19 and 121,98 in SI units)'],
 ['Gas space above the inlet','<span data-m="\\displaystyle 36+\\frac{OD}{2}"></span> in, at least 48 in','Evans (1980) †'],
 ['Gap below the inlet','<span data-m="\\displaystyle 12+\\frac{OD}{2}"></span> in, at least 18 in','Oil & Gas Journal separator guidelines, and the University of Oklahoma notes'],
-['Holding time','5 to 20 min; 10 min to start','5 to 10 min is usual for a drum before a tower (Walas, Chemical Process Equipment, rules of thumb). Up to 20 min here'],
-['Height to diameter','3 to 5','Evans (1980) †. Walas, Chemical Process Equipment, rules of thumb: 2,5 to 5'],
+['Holding time, knock-out drum','10 min to start','Walas, Chemical Process Equipment, rules of thumb: room for 10 min of liquid ahead of a compressor, 5 to 10 min ahead of another tower. Sinnott, section 10.9: at least 10 min'],
+['Holding time, reflux drum','5 min, half full','Walas, Chemical Process Equipment, rules of thumb'],
+['Horizontal: falling droplets','0,07 √((ρ<sub>L</sub> − ρ<sub>V</sub>)/ρ<sub>V</sub>) m/s, times 0,15 without a demister','Coulson & Richardson Vol. 6 (Sinnott), section 10.9 †. This page gives the 0,84 m of the solved example there'],
+['Horizontal: liquid level','Half of the diameter','Sinnott, section 10.9 †, for a first design'],
+['Horizontal: length to diameter','3 up to 20 bar, 4 up to 35 bar, 5 above','Sinnott, section 10.9 †. Accepted here: 2,5 to 5 (Walas)'],
+['Horizontal: space for the gas','At least 12 in, so at least 24 in of diameter when there is gas','Oil & Gas Journal separator guidelines'],
+['Horizontal: inlet for liquid only','At most 1,3 + d/6 ft/s, d in inches','Walas, Chemical Process Equipment, rules of thumb, for the line to a pump'],
+['Vertical: height to diameter','3 to 5','Evans (1980) †. Walas, Chemical Process Equipment, rules of thumb: 2,5 to 5'],
 ['Pipe sizes','Inside and outside diameters up to 24 in','Kern, Table 11'],
 ['Design pressure margin','20%','Chosen for this page. Walas, Chemical Process Equipment, rules of thumb: 10%, or 10 to 25 psi when that is more'],
 ['Allowable stress','13750 psi for SA-285 C, 18750 psi for stainless 316, lower when hot. Taken at the operating temperature plus 28 °C','Brownell and Young, Table 13.1 and Appendix D, Item 4 †. The tables stop at 427 °C for SA-285 C and 343 °C for 316'],
@@ -2568,7 +2700,7 @@ $('bsrc').innerHTML=[
 ['Standard plates','3/16 to 3 in','Brownell and Young, Table 5.6 †. Above 3 in the page rounds up to the next 1/4 in and marks the check as failed']
 ].map(r=>'<tr>'+r.map(c=>`<td>${c}</td>`).join('')+'</tr>').join('');
 $('bform').addEventListener('input',e=>{const t=e.target;if(['bun','bxs','bba','bad'].includes(t.id))return;if(/^ba\d+$/.test(t.id))BQ.s[+t.id.slice(2)][1]=t.value;if(t.dataset.o2)BO[t.dataset.o2]=t.value;if(t.dataset.m3)BM[t.dataset.m3]={r:t.value};bown();bsum1()});
-$('bform').addEventListener('change',e=>{if(e.target.dataset?.n!==undefined||['bh','bm','bsp'].includes(e.target.id))bsum1()});
+$('bform').addEventListener('change',e=>{if(e.target.dataset?.n!==undefined||['bh','bm','bsp','bse','bor'].includes(e.target.id))bsum1()});
 $('bform').addEventListener('submit',e=>{e.preventDefault();if(!brun()){const b=$('bform').querySelector('[aria-invalid=true]')||(!BQ.s.length&&$('bad'));if(b){b.closest('details')?.setAttribute('open','');b.focus()}else $('bout').scrollIntoView();return}
  if($('bout').getBoundingClientRect().top>innerHeight*.6)$('bout').scrollIntoView()});
 $('bun').addEventListener('change',()=>{const u=$('bun').value;$('bun').value='knock-out-drum';location.hash=u});
@@ -2579,7 +2711,9 @@ const bback=o=>{if(!o.c.every(r=>BI.has(r[0])))return false;bload({c:o.c,o:o.o,m
 try{const o=JSON.parse(localStorage.getItem('plantcalc-drum2'));if(o&&!bback(o))bwt=o}catch{}
 brun();
 $('bopt').addEventListener('click',e=>{const b=e.target.closest('button');if(!b||!bl)return;const p=b.dataset.d;$('bD').value=p;bown();brun();$('bopt').querySelector(`[data-d="${p}"]`)?.focus()});
-$('bcopy').addEventListener('click',async()=>{if(!bl)return;const{d}=bl,{v}=bl,q=d.q,F=q.F,u=bu(),pu=$('bpu').value,R=x=>typeof x=='number'?+x.toPrecision(6):x,t=cpt([['Type','Vertical knock-out drum, no demister pad'],['Heads',d.el?'Elliptical 2:1':'Torispherical'],['Material',bl.mat],['Code','ASME Section VIII, Division 1'],[`Operating pressure (${pu} abs)`,v.bP/u],['Operating temperature (C)',v.bT],['Design pressure (bar abs)',d.P],['Design temperature (C)',v.bT+28],['Allowable stress (MPa)',v.bf],['Weld efficiency',v.bE],['Corrosion allowance (mm)',v.bC],[],['Gas (kg/h)',q.WV],['Liquid (kg/h)',q.WL],['Gas flow (m3/h)',d.QV*3600],['Liquid flow (m3/h)',d.QL*3600],['Gas density (kg/m3)',q.rV],['Liquid density (kg/m3)',q.rL],['Separation factor',d.X],['Kv (ft/s)',d.K],['Highest gas velocity (m/s)',d.um],['Gas velocity (m/s)',d.u],['Least diameter (in)',d.Dm],['Inside diameter (in)',d.D],['Inside diameter (m)',d.D*IN],['Inlet nozzle',NPS[d.k][0]+' in'],['Inlet velocity (m/s)',d.un],['Holding time asked (min)',v.bt],['Highest liquid level (m)',d.h*IN],['Room for (min)',d.t],['Shell height (m)',d.H*IN],['Height / diameter',d.ra],['Total height (m)',d.HT],['Vessel volume (m3)',d.vol],['Shell plate needed (mm)',d.ts*25.4],['Shell plate',`${d.s[1]} in = ${f(d.s[0]*25.4,1)} mm`],['Head plate needed (mm)',d.th*25.4],['Head plate',`${d.hp[1]} in = ${f(d.hp[0]*25.4,1)} mm`],['Empty weight (kg)',d.m],['Checks',$('bch').textContent],[],['Component','Feed (kg/h)','Gas (kg/h)','Liquid (kg/h)'],...F.L.map((c,i)=>[c[0],F.kg[i],q.g[i],q.l[i]]),['Total',F.m,q.WV,q.WL],[],...[...$('bmsg').children].map(e=>['Note',e.textContent])].map(r=>r.map(R)));
+$('bcmp').addEventListener('click',e=>{const b=e.target.closest('button');if(!b||!bl)return;const p=b.dataset.o;$('bor').value=p;$('bD').value='';bown();brun();$('bcmp').querySelector(`[data-o="${p}"]`)?.focus()});
+$('bse').addEventListener('change',()=>{const a=$('bse').value=='ac',t=$('bt').value;if(a&&t=='10')$('bt').value=5;else if(!a&&t=='5')$('bt').value=10;bsum1()}); // Walas: 5 min for a reflux drum, 10 min ahead of a compressor
+$('bcopy').addEventListener('click',async()=>{if(!bl)return;const{d}=bl,{v}=bl,q=d.q,F=q.F,u=bu(),pu=$('bpu').value,R=x=>typeof x=='number'?+x.toPrecision(6):x,hz=!!d.hz,gas=!q.none,t=cpt([['Type',`${hz?'Horizontal':'Vertical'} ${v.bse=='ac'?'reflux':'knock-out'} drum, no demister pad`],['Heads',d.el?'Elliptical 2:1':'Torispherical'],['Material',bl.mat],['Code','ASME Section VIII, Division 1'],[`Operating pressure (${pu} abs)`,v.bP/u],['Operating temperature (C)',v.bT],['Design pressure (bar abs)',d.P],['Design temperature (C)',v.bT+28],['Allowable stress (MPa)',v.bf],['Weld efficiency',v.bE],['Corrosion allowance (mm)',v.bC],[],['Gas (kg/h)',q.WV],['Liquid (kg/h)',q.WL],['Gas flow (m3/h)',d.QV*3600],['Liquid flow (m3/h)',d.QL*3600],...(gas?[['Gas density (kg/m3)',q.rV]]:[]),['Liquid density (kg/m3)',q.rL],...(gas?[['Separation factor',d.X]]:[]),...(hz?[['Length / diameter to start',d.r],...(gas?[['Falling speed of droplets (m/s)',d.ua],['Gas velocity (m/s)',d.u],['Gas stays (s)',d.tg],['Droplets need (s)',d.td],['Diameter for the gas (in)',d.Dg]]:[]),['Diameter for the liquid (in)',d.Dl]]:[['Kv (ft/s)',d.K],['Highest gas velocity (m/s)',d.um],['Gas velocity (m/s)',d.u]]),['Least diameter (in)',d.Dm],['Inside diameter (in)',d.D],['Inside diameter (m)',d.D*IN],['Inlet nozzle',NPS[d.k][0]+' in'],['Inlet velocity (m/s)',d.un],['Holding time asked (min)',v.bt],['Highest liquid level (m)',d.h*IN],['Room for (min)',d.t],[hz?'Shell length (m)':'Shell height (m)',d.H*IN],[hz?'Length / diameter':'Height / diameter',d.ra],[hz?'Total length (m)':'Total height (m)',d.HT],['Vessel volume (m3)',d.vol],['Shell plate needed (mm)',d.ts*25.4],['Shell plate',`${d.s[1]} in = ${f(d.s[0]*25.4,1)} mm`],['Head plate needed (mm)',d.th*25.4],['Head plate',`${d.hp[1]} in = ${f(d.hp[0]*25.4,1)} mm`],['Empty weight (kg)',d.m],['Checks',$('bch').textContent],[],['Component','Feed (kg/h)','Gas (kg/h)','Liquid (kg/h)'],...F.L.map((c,i)=>[c[0],F.kg[i],q.g[i],q.l[i]]),['Total',F.m,q.WV,q.WL],[],...[...$('bmsg').children].map(e=>['Note',e.textContent])].map(r=>r.map(R)));
  try{await navigator.clipboard.writeText(t);$('bcopy').textContent='Copied with decimal commas'}catch{$('bcopy').textContent='Copy was blocked'}setTimeout(()=>$('bcopy').textContent='Copy results',2500)});
 
 // ---------- Storage tank. Atmospheric, cone roof, flat bottom. Brownell and Young, API 650 ----------
@@ -4510,23 +4644,38 @@ report('u','pump',{tag:'P-01',use:'feed the 4 bar vessel',ex:'uxs',spare:1,draw:
  ['Do you need a spare?','Pumps are cheap next to the loss when the plant stops, so a pump that runs all the time usually has one standing by. Set the number above the table.'],
  ['Which assumptions are the weakest?',`The pipe length and fittings, because the layout is not drawn yet, and the efficiency${cl?', which is your own value':', which is read from a chart with a band of 8 to 15 points either way'}.`]],
  cost:[ul.stg>1&&!rec&&!/^Rotary/.test(ty)&&['Stages',`about ${ul.stg} impellers in a row`,'A multistage pump costs more than one with a single impeller'],['Flow with margin',`${f(d.Qh,d.Qh<10?3:1)} m³/h (${s4(d.Qh/3.6)} L/s)`,'Size on the price curve'],['Total head',`${f(d.H,1)} m`,'Size on the price curve'],['Flow × √head',`${f(d.gpm*Math.sqrt(d.ft),0)} gal/min·ft½`,'Size factor S in some methods (Seider)'],['Shaft power',`${f(d.Ps,2)} kW`,'Size on some curves'],['Motor',mot(d.nema),'The motor is priced apart'],['Design pressure',PM12(v.up1+L.rho*9.80665*d.H/1e5),'Pressure factor. 20% above the first vessel plus the head of the pump'],['Temperature',`${g(v.uT)} °C`,'Material choice'],['Electricity',`${f(d.Pm,2)} kW`,'Running cost']]}}});
-report('b','knock-out-drum',{tag:'V-101',use:'keep liquid out of the next compressor stage',ex:'bxs',draw:()=>bdraw(),pics:[['bpic','sketch','the sketch'],['bzone','kv-chart','the velocity chart']],get(){
- if(!bl)return null;const{v,d,mat}=bl,q=d.q,F=q.F,pu=$('bpu').value,P=y=>f(y/bu(),y/bu()<100?2:1),ex=+$('bxs').value>0?'Example design':'Your input',s=rsrc(ex,v,BD0),two=drum({...v,bD:d.D,a:v.a},{q:{...q,WV:q.WV*1.2,WL:q.WL*1.2}}),wt=q.L.L.slice().sort((a,b)=>b.w-a.w);
- return{name:'Knock-out drum',type:`Vertical drum without a demister, ${d.el?'elliptical':'torispherical'} heads`,mat:v.bm=='own'?'Your own steel, name it in the box above':mat,std:'ASME Section VIII, Division 1',
- fn:`separate ${jw(q.WL)} kg/h of liquid${wt.length?', mostly '+low(wt[0].n)+',':''} from ${jw(q.WV)} kg/h of gas at ${P(v.bP)} ${pu} abs and ${g(v.bT)} °C`,
- spec:[['Gas / liquid, kg/h',`${jw(q.WV)} / ${jw(q.WL)}`],['Gas / liquid, m³/h',`${f(d.QV*3600,1)} / ${s4(d.QL*3600)}`],[`Pressure, ${pu} abs`,P(v.bP)],['Temperature, °C',g(v.bT)],['Highest gas velocity / used, m/s',`${f(d.um,3)} / ${f(d.u,3)}`],['Inside diameter, m (in)',`${f(d.D*IN)} (${g(d.D)})`],['Height, heads included, m',f(d.HT)],['Height to diameter',f(d.ra)],['Vessel volume, m³',f(d.vol)],['Liquid holding time, min',f(d.t,d.t<1000?1:0)],['Shell / head plate, in',`${d.s[1]} / ${d.hp[1]}`],['Empty weight, kg',f(d.m,0)],['Inlet nozzle, in',NPS[d.k][0]],v.bP<1.013?['Design pressure',VAC]:['Design pressure, bar abs',f(d.P)],['Design temperature, °C',f(v.bT+28,0)]],
+// carry the condensed top of a column, or what leaves a condenser, into the drum. l and g: liquid and gas in kg/h by name
+const toDrum=(l,G,P,T,ac,t)=>{const n=[...new Set([...Object.keys(l),...Object.keys(G)])].map(k=>[k,+((l[k]||0)+(G[k]||0)).toPrecision(7),l[k]||0]).filter(q=>q[1]>0);
+ bload({c:n.map(q=>[q[0],q[1]]),o:Object.fromEntries(n.map(q=>[q[0],G[q[0]]>0?Math.min(q[1],+q[2].toPrecision(7)):q[1]])),bsp:'own',bP:+P.toPrecision(6),bT:+T.toFixed(2),bse:ac?'ac':'ko',bt:ac?5:10});bown();$('bfrom').textContent=t;$('bfrom').hidden=false;brun();location.hash='#knock-out-drum'};
+$('jdrum').addEventListener('click',()=>{if(!jl)return;const{v,c,Ts}=jl,by=(n,x)=>Object.fromEntries(c.L.map((q,i)=>[q[0],n*x[i]*q[2]])),p=v.jcn=='p';
+ toDrum(p?by(c.Lr,c.xt):by(c.Vr,c.xD),p?by(c.D,c.xD):{},v.P1,(p?c.Tt:Ts)-273.15,1,`From the column page: ${p?'the reflux as liquid and the top product as vapour, at the top temperature':'reflux and top product, all condensed, at the boiling point'}. The pressure lost in the condenser is not counted.`)});
+$('qdrum').addEventListener('click',()=>{if(!ql)return;const{v,d}=ql,l={},G={};d.L.forEach((q,i)=>{const x=d.all?q.m:d.lq[i]*q.M*v.qns;l[q.n]=x;if(!d.all)G[q.n]=Math.max(0,q.m-x)});d.G.forEach(q=>G[q.n]=q.m);
+ toDrum(l,G,v.qp,d.T2-273.15,1,`From the condenser page: ${d.all?'all of the vapour, condensed':'the condensate as liquid and the rest as gas'}, at the outlet temperature. The pressure lost in the condenser is not counted.`)});
+report('b','knock-out-drum',{tag:'V-101',use:'keep liquid out of the next compressor stage',ex:'bxs',draw:()=>bdraw(),pics:[['bpic','sketch','the sketch'],['bzone','chart','the chart']],get(){
+ if(!bl)return null;const{v,d,mat}=bl,q=d.q,hz=!!d.hz,gas=!q.none,ac=v.bse=='ac',F=q.F,pu=$('bpu').value,P=y=>f(y/bu(),y/bu()<100?2:1),ex=+$('bxs').value>0?'Example design':'Your input',s=rsrc(ex,v,BD0),two=(hz?drumh:drum)({...v,bD:d.D,a:v.a},{q:{...q,WV:q.WV*1.2,WL:q.WL*1.2}}),wt=q.L.L.slice().sort((a,b)=>b.w-a.w);
+ $('brpfor').placeholder=ac?'keep the reflux pump supplied':'keep liquid out of the next compressor stage';
+ return{name:ac?'Reflux drum':'Knock-out drum',type:`${hz?'Horizontal':'Vertical'} drum${gas?' without a demister':''}, ${d.el?'elliptical':'torispherical'} heads`,mat:v.bm=='own'?'Your own steel, name it in the box above':mat,std:'ASME Section VIII, Division 1',
+ fn:!gas?`hold ${g(+f(d.t,1).replace(',','.'))} min of the condensed liquid, ${jw(q.WL)} kg/h${wt.length?', mostly '+low(wt[0].n)+',':''} at ${P(v.bP)} ${pu} abs and ${g(v.bT)} °C`:`separate ${jw(q.WL)} kg/h of liquid${wt.length?', mostly '+low(wt[0].n)+',':''} from ${jw(q.WV)} kg/h of gas at ${P(v.bP)} ${pu} abs and ${g(v.bT)} °C`,
+ spec:[['Position',hz?'Horizontal':'Vertical'],['Gas / liquid, kg/h',`${gas?jw(q.WV):0} / ${jw(q.WL)}`],['Gas / liquid, m³/h',`${gas?f(d.QV*3600,1):0} / ${s4(d.QL*3600)}`],[`Pressure, ${pu} abs`,P(v.bP)],['Temperature, °C',g(v.bT)],!hz?['Highest gas velocity / used, m/s',`${f(d.um,3)} / ${f(d.u,3)}`]:gas?['Gas stays / droplets need, s',`${f(d.tg,1)} / ${f(d.td,1)}`]:null,['Inside diameter, m (in)',`${f(d.D*IN)} (${g(d.D)})`],[hz?'Length, heads included, m':'Height, heads included, m',f(d.HT)],[hz?'Length to diameter':'Height to diameter',f(d.ra)],['Vessel volume, m³',f(d.vol)],[hz?'Liquid holding time, half full, min':'Liquid holding time, min',f(d.t,d.t<1000?1:0)],['Shell / head plate, in',`${d.s[1]} / ${d.hp[1]}`],['Empty weight, kg',f(d.m,0)],['Inlet nozzle, in',NPS[d.k][0]],v.bP<1.013?['Design pressure',VAC]:['Design pressure, bar abs',f(d.P)],['Design temperature, °C',f(v.bT+28,0)]].filter(Boolean),
  notes:[v.bP<1.013?'It runs under vacuum. The shell and heads are thick enough for the outside air (Windenburg and Trilling, safety factor 3).':'',bmat().length?`${mat} does not suit ${jx(bmat())} here. ${bmat().some(n=>HALO.test(cap1(n)))?'Take a lining, graphite or a nickel alloy from a corrosion table.':steel(q.L.L.map(c=>[c.n,c.w]),v.bT)}`:'',bother()],
- basis:[...F.L.map((c,i)=>[`Feed of ${low(c[0])}`,`${jw(F.kg[i])} kg/h`,ex]),['Pressure and temperature',`${P(v.bP)} ${pu} abs, ${g(v.bT)} °C`,ex],['Liquid in the feed',v.o?'Own amounts':"Raoult's law",v.o?ex:'The same as the gas cooler page'],['Liquid holding time',g(v.bt)+' min',s('bt','Chosen for this page; Walas gives 5 to 10 min')],['Vapour velocity factor','Published equation','The chart of Evans, Fig. 5-1'],['Allowable stress',f(v.bf,1)+' MPa',v.bm=='own'?ex:'Brownell and Young'],['Weld efficiency',g(v.bE),s('bE','Brownell and Young')],['Corrosion allowance',g(v.bC)+' mm',s('bC','Chosen for this page')],['Pressure margin',g(v.bs)+'%',s('bs','Chosen for this page; Walas asks at least 10%')],['Densities and vapour pressures','See the table under Sources','Yaws handbook, Peng-Robinson for the gas']],
- eq:[String.raw`X = \frac{W_L}{W_V}\sqrt{\frac{\rho_V}{\rho_L}}`,String.raw`u_{\max} = K_v\sqrt{\frac{\rho_L - \rho_V}{\rho_V}}`,String.raw`D_{\min} = \sqrt{\frac{4\,Q_V}{\pi\,u_{\max}}}`,String.raw`H_L = \frac{4\,Q_L\,t}{\pi\,D^2}`,String.raw`t_{\text{shell}} = \frac{P\,r}{f\,E - 0.6\,P} + C`,d.el?String.raw`t_{\text{head}} = \frac{P\,D}{2\,f\,E - 0.2\,P} + C`:String.raw`t_{\text{head}} = \frac{0.885\,P\,r_c}{f\,E - 0.1\,P} + C`,...(d.vc?[String.raw`P_a = \frac{1}{3}\,\frac{2.42\,E\,x^{2.5}}{0.9317\,(L/OD - 0.45\sqrt{x})}, \quad x = \frac{t - C}{OD}`]:[])],
- eqn:'W in kg/h, Q in m³/s. K<sub>v</sub> comes from the chart of Evans, written as an equation. Sources: Evans (1980) and Walas for the drum, ASME Section VIII, Division 1, for the wall, Yaws for the properties.',
- qa:[['Why a vertical drum?',`There is ${q.WL/q.WV<.1?'little liquid':'more gas than liquid by volume'} (${f(q.WL/(q.WL+q.WV)*100,1)}% by mass), and a vertical drum takes little floor space.${d.X>1?' With this much liquid a horizontal drum is worth a look.':''}`],
+ basis:[...F.L.map((c,i)=>[`Feed of ${low(c[0])}`,`${jw(F.kg[i])} kg/h`,ex]),['Pressure and temperature',`${P(v.bP)} ${pu} abs, ${g(v.bT)} °C`,ex],['Liquid in the feed',v.o?'Own amounts':"Raoult's law",v.o?ex:'The same as the gas cooler page'],['Liquid holding time',g(v.bt)+' min',v.bt==(ac?5:10)?ac?'Walas, 5 min half full for a reflux drum':'Walas, 10 min ahead of a compressor':ex],...(hz?[['Length to diameter',g(d.r),v.brr?ex:'Sinnott, section 10.9, by pressure'],['Liquid level','Half of the diameter','Sinnott, section 10.9'],gas&&['Falling speed of droplets','0,15 × 0,07 √((ρL − ρV)/ρV) m/s','Sinnott, section 10.9, no demister']]:[['Vapour velocity factor','Published equation','The chart of Evans, Fig. 5-1']]),['Allowable stress',f(v.bf,1)+' MPa',v.bm=='own'?ex:'Brownell and Young'],['Weld efficiency',g(v.bE),s('bE','Brownell and Young')],['Corrosion allowance',g(v.bC)+' mm',s('bC','Chosen for this page')],['Pressure margin',g(v.bs)+'%',s('bs','Chosen for this page; Walas asks at least 10%')],['Densities and vapour pressures','See the table under Sources','Yaws handbook, Peng-Robinson for the gas']],
+ eq:[...(hz?[...(gas?[String.raw`u_a = 0.15 \times 0.07\sqrt{\frac{\rho_L - \rho_V}{\rho_V}}`,String.raw`D_V = \sqrt{\frac{4\,Q_V}{\pi\,r\,u_a}}`]:[]),String.raw`D_L = \sqrt[3]{\frac{8\,Q_L\,t}{\pi\,r}}`,String.raw`L = r\,D`]:[String.raw`X = \frac{W_L}{W_V}\sqrt{\frac{\rho_V}{\rho_L}}`,String.raw`u_{\max} = K_v\sqrt{\frac{\rho_L - \rho_V}{\rho_V}}`,String.raw`D_{\min} = \sqrt{\frac{4\,Q_V}{\pi\,u_{\max}}}`,String.raw`H_L = \frac{4\,Q_L\,t}{\pi\,D^2}`]),String.raw`t_{\text{shell}} = \frac{P\,r}{f\,E - 0.6\,P} + C`,d.el?String.raw`t_{\text{head}} = \frac{P\,D}{2\,f\,E - 0.2\,P} + C`:String.raw`t_{\text{head}} = \frac{0.885\,P\,r_c}{f\,E - 0.1\,P} + C`,...(d.vc?[String.raw`P_a = \frac{1}{3}\,\frac{2.42\,E\,x^{2.5}}{0.9317\,(L/OD - 0.45\sqrt{x})}, \quad x = \frac{t - C}{OD}`]:[])],
+ eqn:hz?'Q in m³/s, t in s, r is the length over the diameter. The drum is half full. Sources: Sinnott, section 10.9, and Walas for the drum, ASME Section VIII, Division 1, for the wall, Yaws for the properties.':'W in kg/h, Q in m³/s. K<sub>v</sub> comes from the chart of Evans, written as an equation. Sources: Evans (1980) and Walas for the drum, ASME Section VIII, Division 1, for the wall, Yaws for the properties.',
+ qa:[...(hz?[['Why a horizontal drum?',d.why=='X'?`There is far more liquid than gas. The separation factor is ${f(d.X)}, and the chart for a vertical drum ends at 5.`:ac?'It mostly holds liquid. Lying down it has a large liquid surface and a level that changes slowly. Walas says that liquid drums usually lie down.':'It was chosen by hand. It holds more liquid at a low height, but takes more floor than a vertical drum.'],
+ ['What is the difference between a knock-out drum and an accumulator?','A knock-out drum takes a little liquid out of a gas, so the gas sets its size. An accumulator, such as a reflux drum, holds liquid so that the pump behind it runs steadily, so the holding time sets its size.'],
+ ['What sets the diameter?',$('bwhy').textContent],
+ ['What sets the length?',`${f(d.ra)} times the diameter. ${v.brr?'The ratio was chosen by hand.':`Sinnott gives ${g(d.r)} at ${f(v.bP,1)} bar.`} Walas accepts 2,5 to 5.`],
+ gas&&['How does the gas lose its droplets?',`They fall at ${f(d.ua,3)} m/s and need ${f(d.td,1)} s to reach the liquid. The gas stays ${f(d.tg,1)} s.`],
+ ['Why this holding time?',`${ac?'It keeps the reflux pump running while the operator reacts, when the condenser stops. Walas gives 5 min with the drum half full.':'It gives the operator time when the liquid valve fails. Walas asks for room for 10 min ahead of a compressor.'} This drum holds ${f(d.t,d.t<100?1:0)} min.`],
+ ac&&['How high must it stand?','High enough for the reflux pump. The liquid leaves the condenser near its boiling point, so only the height of the drum above the pump gives the NPSH. Check it on the pump page.']]:[['Why a vertical drum?',`There is ${q.WL/q.WV<.1?'little liquid':'more gas than liquid by volume'} (${f(q.WL/(q.WL+q.WV)*100,1)}% by mass), and a vertical drum takes little floor space.${d.X>1?' With this much liquid a horizontal drum is worth a look.':''}`],
  ['Why no demister?','The velocity factor used here is for a drum without one. A demister would allow a smaller diameter but can block.'],
  ['What sets the diameter?',$('bwhy').textContent],
  ['What sets the height?',`${f(d.hv*IN)} m of gas space above the inlet, ${f(d.hc*IN)} m between the inlet and the liquid, and ${f(d.h*IN)} m of liquid. The height is ${f(d.ra)} times the diameter, ${d.ra>=3-1e-9&&d.ra<=5+1e-9?'inside':'outside'} the usual 3 to 5.`],
- ['Why this holding time?',`${g(v.bt)} min gives the operator time when the liquid valve fails. Walas gives 5 to 10 min for a drum before a tower.${d.t>v.bt*1.05?` This drum holds ${f(d.t,d.t<100?1:0)} min at its highest level, because the height is at least 3 times the diameter.`:''}`],
+ ['Why this holding time?',`${g(v.bt)} min gives the operator time when the liquid valve fails. ${ac?'Walas gives 5 min, half full, for a reflux drum.':'Walas asks for room for 10 min of liquid ahead of a compressor, and 5 to 10 min ahead of a tower.'}${d.t>v.bt*1.05?` This drum holds ${f(d.t,d.t<100?1:0)} min at its highest level, because the height is at least 3 times the diameter.`:''}`]]),
  ['How thick is the wall, and why?',`Pressure needs ${f(d.ts*25.4,1)} mm for the shell, of which ${g(v.bC)} mm is for corrosion. The next standard plate is ${jp(d.s0)}.${d.vc&&d.s[0]>d.s0[0]?` The drum runs under vacuum, and the outside air asks for ${jp(d.s)}.`:''}`],
- two&&two.m&&['What if the flow goes up by 20%?',`The gas would move at ${f(two.u,3)} m/s against a limit of ${f(two.um,3)}, so it ${two.u<=two.um?'still works':'would carry liquid out'}. The liquid would be held for ${f(d.t/1.2,1)} min.`],
- ['Which assumptions are the weakest?',v.o?'The liquid amounts, which you entered, and the velocity factor, which comes from a chart.':"Raoult's law for the split, and the velocity factor, which comes from a chart."]],
+ two&&two.m&&hz&&['What if the flow goes up by 20%?',`${gas?`The gas would stay ${f(d.tg/1.2,1)} s and droplets need ${f(d.td,1)} s, so it ${d.tg/1.2>=d.td?'still works':'would carry liquid out'}. `:''}The liquid would be held for ${f(d.t/1.2,1)} min.`],
+ two&&two.m&&!hz&&['What if the flow goes up by 20%?',`The gas would move at ${f(two.u,3)} m/s against a limit of ${f(two.um,3)}, so it ${two.u<=two.um?'still works':'would carry liquid out'}. The liquid would be held for ${f(d.t/1.2,1)} min.`],
+ ['Which assumptions are the weakest?',`${v.o?'The liquid amounts, which you entered':"Raoult's law for the split"}, and ${hz?gas?'the 15% of the falling speed used without a demister':'the holding time, which is a rule of thumb':'the velocity factor, which comes from a chart'}.`]],
  cost:[['Inside diameter',`${f(d.D*IN)} m (${g(d.D)} in)`,'Vessel size'],['Shell length between the heads',`${f(d.H*IN)} m`,'Vessel size'],['Vessel volume',`${f(d.vol)} m³`,'Some price curves use volume'],['Shell plate',jp(d.s),'Weight'],['Head plate',jp(d.hp),'Weight'],['Empty weight',`${f(d.m,0)} kg`,'Main size on most vessel price curves'],['Design pressure',v.bP<1.013?VAC:PGA(d.P),'Pressure factor'],['Design temperature',`${f(v.bT+28,0)} °C`,'Material choice']]}}});
 report('y','storage-tank',{tag:'TK-01',use:'store the product before loading',ex:'yxs',draw:()=>ydraw(),pics:[['ypic','sketch','the sketch'],['yzone','plates','the plate chart']],get(){
  if(!yl)return null;const{v,d,mat}=yl,L=d.L,z=d.z,ex=+$('yxs').value>0?'Example design':'Your input',s=rsrc(ex,v,YD0),bot=z.cs.at(-1),nk=v.nop.length>0,mm=p=>`${fr(p)} in (${f(p*25.4,1)} mm)`,org=L.L.filter(c=>c.w>0).sort((a,b)=>b.w-a.w);
@@ -4571,6 +4720,8 @@ const VIEWS=['compressor','components','gas-cooler','condenser','heat-exchanger'
 function route(){let q=location.hash.slice(1);if(q=='double-pipe'){if($('kxs').value=='1')kload(KS[2][1]),$('kxs').value='2';/* the first example is too large for a double pipe */if($('kty').value!='dp'){$('kty').value='dp';if($('ksz').value=='own')$('ksz').value='auto'}krun();q='gas-cooler';try{history.replaceState(null,'','#gas-cooler')}catch{}}const h=VIEWS.includes(q)?q:'compressor';for(const n of VIEWS)$('v-'+n).hidden=n!=h;boot(h);document.querySelectorAll('nav a').forEach(a=>a.hash=='#'+h?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));draw();kdraw();udraw();bdraw();jdraw();ydraw();hdraw();if(h=='components')zdraw();if(h=='condenser'&&!ql&&$('qgood').dataset.seen!='1'){$('qgood').dataset.seen='1';qrun()}else qdraw()}
 addEventListener('hashchange',()=>{route();scrollTo(0,0)});
 route();
+// Excel files with live formulas: excel.js makes them from the last run
+if(self.XLS){XLS.K={BI,qk,F29,DOWT,T9L,TB,NP,HP,type,R,NPS,NOD,PL,SF,PY,PYL,PHP,TD,SPLIT,YGAS,muc,utc,nodisN,saveF};[['c','Compressor C-101',()=>last&&{...last,type:$('T2').textContent},'copy'],['k','Gas cooler E-101',()=>kl&&{...kl,type:$('kT').textContent},'kcopy'],['q','Condenser E-101',()=>ql&&{...ql},'qcopy'],['h','Heat exchanger E-101',()=>hl&&{...hl,type:$('hT').textContent},'hcopy'],['j','Distillation column T-101',()=>jl&&{...jl},'jcopy'],['b','Drum V-101',()=>bl&&{...bl},'bcopy'],['u','Pump P-101',()=>ul&&{...ul},'ucopy'],['y','Storage tank TK-101',()=>yl&&{...yl},'ycopy']].forEach(a=>XLS.page(...a))}
 const idle=self.requestIdleCallback||(f=>setTimeout(f,60)),rest=[...VIEWS],next=()=>{const k=rest.shift();if(k){boot(k);idle(next)}};idle(next);
 }
 </script>
