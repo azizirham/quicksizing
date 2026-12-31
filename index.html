@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <title>Plant design calculator</title>
-<meta name="claude:search" content="A chemical plant design calculation site. One page simulates a gas compressor: choose components from a bank of about 5300 compounds, enter flows, inlet and outlet pressure, run, and read the compressor type, compression ratio, compressibility factor Z, stages, power and motor. Another sizes a shell-and-tube or double-pipe gas cooler by Kern's method and lists the standard sizes that pass. A third sizes a pump: pipe, head, power, motor and NPSH. A fourth sizes a vertical knock-out drum: diameter, height, wall thickness and weight. A fifth sizes an atmospheric storage tank: standard size, shell plates, roof and weight. A sixth designs a total or partial condenser: dew point, heat duty by zones, area and standard shell sizes. A seventh designs a distillation column by the shortcut method (Fenske, Underwood, Gilliland): reflux, trays, diameter, height, wall and duties. Each page ends with a report sheet and the numbers for a cost estimate. Every step is shown, with pass or fail checks. Properties are from Yaws. Another view lists the calculations planned for the site, from mass balance to economics. Equipment menu at the side, inputs beside results, tabs for working and sources. Slate grey and teal.">
+<meta name="claude:search" content="A chemical plant design calculation site. One page simulates a gas compressor: choose components from a bank of about 5300 compounds, enter flows, inlet and outlet pressure, run, and read the compressor type, compression ratio, compressibility factor Z, stages, power and motor. Another sizes a shell-and-tube or double-pipe gas cooler by Kern's method and lists the standard sizes that pass. A third sizes a pump: pipe, head, power, motor and NPSH. A fourth sizes a vertical knock-out drum: diameter, height, wall thickness and weight. A fifth sizes an atmospheric storage tank: standard size, shell plates, roof and weight. A sixth designs a total or partial condenser: dew point, heat duty by zones, area and standard shell sizes. A seventh designs a distillation column by the shortcut method (Fenske, Underwood, Gilliland): reflux, trays, diameter, height, wall and duties. Each page ends with a report sheet and the numbers for a cost estimate. Every step is shown, with pass or fail checks. Properties are from Yaws. Another view lists the calculations planned for the site, from mass balance to economics. Equipment menu at the side, inputs beside results, tabs for working and sources. Steel grey and graphite with one orange accent.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="katex.css">
 <link rel="stylesheet" href="font.css">
@@ -55,11 +55,9 @@
 <div id="wait" hidden><h2>Not run yet</h2><p style="margin:10px 0 14px">These are still needed:</p></div>
 <div id="good"><p id="old" class="old" hidden>The inputs changed after this run. Run again to update these results.</p>
 <p id="cwarn" class="old" hidden></p>
-<p id="cap"></p><div class="big ty" id="T2" role="heading" aria-level="2"></div><p id="why" style="margin-top:12px"></p>
-<dl class="k" id="key"></dl>
+<div class="hero"><div class="say"><p id="cap"></p><div class="big ty" id="T2" role="heading" aria-level="2"></div><p id="why" style="margin-top:12px"></p></div><svg id="saw" role="img" aria-label="Gas temperature through the compressor stages"></svg><dl class="k" id="key"></dl></div>
 <p><small>Compression ratio is outlet pressure over inlet pressure. The compressibility factor Z compares the real gas volume with an ideal gas, which has Z = 1.</small></p>
-<svg id="saw" role="img" aria-label="Gas temperature through the compressor stages"></svg>
-<h2 id="cch" style="font-size:22px;margin:18px 0 6px"></h2><table id="cchecks" class="chk"></table></div>
+<h2 id="cch" style="margin-block:34px 10px"></h2><table id="cchecks" class="chk"></table></div>
 <ul id="msg" class="msg"></ul><div class="row" id="cact"><button type="button" id="copy">Copy results</button></div>
 </div></div>
 
@@ -97,8 +95,7 @@
 <p id="zcnt" class="mute" style="margin-top:12px" role="status"></p>
 <ul id="zl" class="bl"></ul><div class="row"><button type="button" id="zmore">Show more</button></div></div>
 <div class="out" id="zout">
-<div class="big ty" id="znm"></div><p id="zfm" style="margin-top:8px;font-size:18px"></p>
-<dl class="k" id="zk"></dl>
+<div class="hero plain"><div class="say"><div class="big ty" id="znm"></div><p id="zfm"></p></div><dl class="k" id="zk"></dl></div>
 <form id="zform" class="f" style="align-items:end;margin-top:6px"><label><span id="zfu">Flow, kg/h</span><input id="zfl" type="text" data-n inputmode="decimal" autocomplete="off" data-min="0"></label><button type="submit" id="zadd">Add to the compressor feed</button></form>
 <p id="zst" role="status" style="margin-top:10px"></p>
 <div class="row"><a class="b" href="#compressor">Go to the compressor</a><button type="button" id="zcopy">Copy this data</button></div>
@@ -164,10 +161,9 @@
 <div class="out" id="kout" tabindex="-1">
 <div id="kwait" hidden><h2>Not run yet</h2><p style="margin:10px 0 14px">These are still needed:</p></div>
 <div id="kgood"><p id="kold" class="old" hidden>The inputs changed after this run. Run again to update these results.</p>
-<p id="kcap"></p><div class="big ty" id="kT" role="heading" aria-level="2"></div><p id="kwhy" style="margin-top:12px"></p><dl class="k" id="kkey"></dl>
+<div class="hero"><div class="say"><p id="kcap"></p><div class="big ty" id="kT" role="heading" aria-level="2"></div><p id="kwhy" style="margin-top:12px"></p></div><svg id="kpic" role="img" aria-label="Drawing of the cooler"></svg><dl class="k" id="kkey"></dl></div>
 <p><small>U is the heat that passes per area and per degree. Clean U is for a new cooler. Design U is what this area has to deliver, and the gap between them is the allowance for dirt, called fouling. F corrects the mean temperature difference (LMTD) when the water makes more than one pass.</small></p>
-<svg id="kpic" role="img" aria-label="Drawing of the cooler"></svg>
-<h2 id="kch" style="font-size:22px;margin:18px 0 6px"></h2><table id="kchecks" class="chk"></table></div>
+<h2 id="kch" style="margin-block:34px 10px"></h2><table id="kchecks" class="chk"></table></div>
 <ul id="kmsg" class="msg"></ul><div class="row" id="kact"><button type="button" id="kcopy">Copy results</button></div></div></div>
 <div id="kdetail">
 <section data-tab="results" class="w"><h2>Smallest sizes that pass</h2><p class="mute" style="margin:10px 0 18px" id="kopn"></p><div class="scroll"><table class="n" id="kopt"></table></div></section>
@@ -223,9 +219,9 @@
 <div class="out" id="qout" tabindex="-1">
 <div id="qwait" hidden><h2>Not run yet</h2><p style="margin:10px 0 14px">These are still needed:</p></div>
 <div id="qgood"><p id="qold" class="old" hidden>The inputs changed after this run. Run again to update these results.</p>
-<p id="qcap"></p><div class="big" id="qA"></div><p id="qwhy" style="margin-top:12px"></p><dl class="k" id="qkey"></dl>
-<svg id="qpic" role="img" aria-label="Temperature of the vapour and of the cooling water against the share of heat removed"></svg>
-<h2 id="qhead" style="font-size:22px;margin:18px 0 6px"></h2><table id="qchecks" class="chk"></table></div>
+<div class="hero"><div class="say"><p id="qcap"></p><div class="big" id="qA"></div><p id="qwhy" style="margin-top:12px"></p></div><svg id="qpic" role="img" aria-label="Temperature of the vapour and of the cooling water against the share of heat removed"></svg><dl class="k" id="qkey"></dl></div>
+
+<h2 id="qhead" style="margin-block:34px 10px"></h2><table id="qchecks" class="chk"></table></div>
 <ul id="qmsg" class="msg"></ul><div class="row" id="qact"><button type="button" id="qdrum">Size the drum after it</button><button type="button" id="qcopy">Copy results</button></div></div></div>
 <div id="qdetail">
 <section data-tab="results" class="w"><h2>Standard sizes that pass</h2><p class="mute" id="qoptp" style="margin:10px 0 18px"></p><div class="scroll"><table class="n" id="qopt"></table></div></section>
@@ -306,9 +302,9 @@
 <div class="out" id="hout" tabindex="-1">
 <div id="hwait"><h2>Not run yet</h2><p style="margin:10px 0 14px">These are still needed:</p></div>
 <div id="hgood" hidden><p id="hold" class="old" hidden>The inputs changed after this run. Run again to update these results.</p>
-<p id="hcap"></p><div class="big ty" id="hT" role="heading" aria-level="2"></div><p id="hwhy" style="margin-top:12px"></p><dl class="k" id="hkey"></dl>
-<svg id="hpic" role="img" aria-label="Drawing of the exchanger"></svg>
-<h2 id="hch" style="font-size:22px;margin:18px 0 6px"></h2><table id="hchecks" class="chk"></table></div>
+<div class="hero"><div class="say"><p id="hcap"></p><div class="big ty" id="hT" role="heading" aria-level="2"></div><p id="hwhy" style="margin-top:12px"></p></div><svg id="hpic" role="img" aria-label="Drawing of the exchanger"></svg><dl class="k" id="hkey"></dl></div>
+
+<h2 id="hch" style="margin-block:34px 10px"></h2><table id="hchecks" class="chk"></table></div>
 <ul id="hmsg" class="msg"></ul><div class="row" id="hact" hidden><button type="button" id="hcopy">Copy results</button></div></div></div>
 <div id="hdetail" hidden>
 <section data-tab="results" class="w"><h2>Why this type</h2><div class="scroll" style="margin-top:14px"><table class="stack" id="htyp"></table></div></section>
@@ -371,10 +367,9 @@
 <div class="out" id="uout" tabindex="-1">
 <div id="uwait" hidden><h2>Not run yet</h2><p style="margin:10px 0 14px">These are still needed:</p></div>
 <div id="ugood"><p id="uold" class="old" hidden>The inputs changed after this run. Run again to update these results.</p>
-<p id="ucap"></p><div class="big ty" id="uH" role="heading" aria-level="2"></div><p id="uwhy" style="margin-top:12px"></p><dl class="k" id="ukey"></dl>
+<div class="hero"><div class="say"><p id="ucap"></p><div class="big ty" id="uH" role="heading" aria-level="2"></div><p id="uwhy" style="margin-top:12px"></p></div><svg id="upic" role="img" aria-label="Sketch of the two vessels, the pump and the pipe between them"></svg><dl class="k" id="ukey"></dl></div>
 <p><small>Head is the energy that the pump adds, written as metres of this liquid. NPSH is how far the pressure at the pump inlet is above boiling, also in metres. With too little of it the liquid boils inside the pump and damages it.</small></p>
-<svg id="upic" role="img" aria-label="Sketch of the two vessels, the pump and the pipe between them"></svg>
-<h2 id="uch" style="font-size:22px;margin:18px 0 6px"></h2><table id="uchecks" class="chk"></table></div>
+<h2 id="uch" style="margin-block:34px 10px"></h2><table id="uchecks" class="chk"></table></div>
 <ul id="umsg" class="msg"></ul><div class="row" id="uact"><button type="button" id="ucopy">Copy results</button></div></div></div>
 <div id="udetail">
 <section data-tab="results" class="w"><h2>What the pipe size does</h2><p class="mute" style="margin:10px 0 18px">The same line with one pipe size on both sides. A smaller pipe costs less but needs more power. Choose one to load it.</p><div class="scroll"><table class="n" id="uopt"></table></div></section>
@@ -443,9 +438,9 @@
 <div class="out" id="jout" tabindex="-1">
 <div id="jwait" hidden><h2>Not run yet</h2><p style="margin:10px 0 14px">These are still needed:</p></div>
 <div id="jgood"><p id="jold" class="old" hidden>The inputs changed after this run. Run again to update these results.</p>
-<p id="jcap"></p><div class="big" id="jB"></div><p id="jwhy" style="margin-top:12px"></p><dl class="k" id="jkey"></dl>
-<svg id="jpic" role="img" aria-label="Sketch of the column with its feed, trays, condenser and reboiler"></svg>
-<h2 id="jch" style="font-size:22px;margin:18px 0 6px"></h2><table id="jchecks" class="chk"></table></div>
+<div class="hero tall"><div class="say"><p id="jcap"></p><div class="big" id="jB"></div><p id="jwhy" style="margin-top:12px"></p></div><svg id="jpic" role="img" aria-label="Sketch of the column with its feed, trays, condenser and reboiler"></svg><dl class="k" id="jkey"></dl></div>
+
+<h2 id="jch" style="margin-block:34px 10px"></h2><table id="jchecks" class="chk"></table></div>
 <ul id="jmsg" class="msg"></ul><div class="row" id="jact"><button type="button" id="jdrum">Size the reflux drum</button><button type="button" id="jcopy">Copy results</button></div></div></div>
 <div id="jdetail">
 <section data-tab="results" class="w"><h2>Where the feed goes</h2><p class="mute" id="jspn" style="margin:10px 0 18px"></p><div class="scroll"><table class="n" id="jsplit"></table></div></section>
@@ -503,9 +498,9 @@
 <div class="out" id="bout" tabindex="-1">
 <div id="bwait" hidden><h2>Not run yet</h2><p style="margin:10px 0 14px">These are still needed:</p></div>
 <div id="bgood"><p id="bold" class="old" hidden>The inputs changed after this run. Run again to update these results.</p>
-<p id="bcap"></p><div class="big" id="bB"></div><p id="bwhy" style="margin-top:12px"></p><dl class="k" id="bkey"></dl>
-<svg id="bpic" role="img" aria-label="Sketch of the drum with its liquid level and inlet nozzle, to scale"></svg>
-<h2 id="bch" style="font-size:22px;margin:18px 0 6px"></h2><table id="bchecks" class="chk"></table></div>
+<div class="hero tall"><div class="say"><p id="bcap"></p><div class="big" id="bB"></div><p id="bwhy" style="margin-top:12px"></p></div><svg id="bpic" role="img" aria-label="Sketch of the drum with its liquid level and inlet nozzle, to scale"></svg><dl class="k" id="bkey"></dl></div>
+
+<h2 id="bch" style="margin-block:34px 10px"></h2><table id="bchecks" class="chk"></table></div>
 <ul id="bmsg" class="msg"></ul><div class="row" id="bact"><button type="button" id="bcopy">Copy results</button></div></div></div>
 <div id="bdetail">
 <section data-tab="results" class="w"><h2>Where the feed goes</h2><p class="mute" id="bspn" style="margin:10px 0 18px"></p><div class="scroll"><table class="n" id="bsplit"></table></div></section>
@@ -556,10 +551,9 @@
 <div class="out" id="yout" tabindex="-1">
 <div id="ywait" hidden><h2>Not run yet</h2><p style="margin:10px 0 14px">These are still needed:</p></div>
 <div id="ygood"><p id="yold" class="old" hidden>The inputs changed after this run. Run again to update these results.</p>
-<p id="ycap"></p><div class="big" id="yB"></div><p id="ywhy" style="margin-top:12px"></p><dl class="k" id="ykey"></dl>
+<div class="hero"><div class="say"><p id="ycap"></p><div class="big" id="yB"></div><p id="ywhy" style="margin-top:12px"></p></div><svg id="ypic" role="img" aria-label="Sketch of the tank with its liquid level and shell plates, to scale"></svg><dl class="k" id="ykey"></dl></div>
 <p style="margin-bottom:14px"><small><b>Not checked yet:</b> the roof plate follows a rule quoted on a forum for a roof load up to 2,2 kPa, not read in API 650 itself. Check it against the standard before you use it.</small></p>
-<svg id="ypic" role="img" aria-label="Sketch of the tank with its liquid level and shell plates, to scale"></svg>
-<h2 id="ych" style="font-size:22px;margin:18px 0 6px"></h2><table id="ychecks" class="chk"></table></div>
+<h2 id="ych" style="margin-block:34px 10px"></h2><table id="ychecks" class="chk"></table></div>
 <ul id="ymsg" class="msg"></ul><div class="row" id="yact"><button type="button" id="ycopy">Copy results</button></div></div></div>
 <div id="ydetail">
 <section data-tab="results" class="w"><h2>Standard sizes that hold it</h2><p class="mute" style="margin:10px 0 18px">The lightest standard tanks with enough volume, next to the automatic choice. Less steel usually costs less, but a wide tank needs more land and a heavier roof frame, which is not in the weight. Choose one to load it.</p><div class="scroll"><table class="n" id="yopt"></table></div></section>
@@ -1046,12 +1040,12 @@ function draw(){
  const sk=w<34?2:1;for(let i=0;i<=n;i++)o+=ln(X(i),bot+26,X(i),bot+31,'stroke="var(--edge)"')+((n-i)%sk?'':`<text x="${X(i)}" y="${bot+46}" text-anchor="middle">${p(i?all[i-1].P2:v.p1)}</text>`);
  if(lm)o+=ln(l,Y(v.lim),R,Y(v.lim),'stroke="currentColor" stroke-width="1.5" stroke-dasharray="6 5"');
  all.forEach((a,i)=>{const nx=all[i+1],K=a.t+273.15,k=(a.t2+273.15)/K,pt=Array.from({length:13},(_,j)=>X(i+j/12).toFixed(1)+','+Y(K*k**(j/12)-273.15).toFixed(1)).join(' ');
- if(nx)o+=ln(X(i+1),Y(a.t2),X(i+1),Y(nx.t),'stroke="var(--edge)" stroke-width="2"');
- o+=`<polyline points="${pt}" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>`;
+ if(nx)o+=ln(X(i+1),Y(a.t2),X(i+1),Y(nx.t),'stroke="var(--cold)" stroke-width="2.5"');
+ o+=`<polyline points="${pt}" fill="none" stroke="var(--hot)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>`;
  const up=nx&&nx.t>a.t2,tx=(i,t,b)=>`<text x="${X(i)+(i?0:7)}" y="${Y(t)+(b?i?20:18:-9)}" text-anchor="${i?'middle':'start'}" ${halo()}>${f(t,0)}</text>`;
  lab+=tx(i+1,a.t2,up);if(i<2)lab+=tx(i,a.t,!(i&&a.t>all[i-1].t2));
  bd+=badge(X(i+.5),Y(K*Math.sqrt(k)-273.15),a.s,`Stage ${a.s}: ${p(a.P1)} to ${p(a.P2)} ${pu}, ${f(a.t,1)} to ${f(a.t2,1)} °C`)});
- let x=nar?0:R,ky='';const it=[['Compression',84,'stroke-width="3"'],...(n>1?[['Cooling',56,'style="stroke:var(--edge)" stroke-width="2"']]:[]),...(lm?[[`Limit ${g(v.lim)} °C`,60+7*g(v.lim).length,'stroke-width="1.5" stroke-dasharray="6 5"']]:[])],yk=nar?36:14;
+ let x=nar?0:R,ky='';const it=[['Compression',84,'style="stroke:var(--hot)" stroke-width="4"'],...(n>1?[['Cooling',56,'style="stroke:var(--cold)" stroke-width="2.5"']]:[]),...(lm?[[`Limit ${g(v.lim)} °C`,60+7*g(v.lim).length,'stroke-width="1.5" stroke-dasharray="6 5"']]:[])],yk=nar?36:14;
  if(!nar)x=R-it.reduce((q,r)=>q+r[1]+38,-10);
  it.forEach(r=>{ky+=ln(x,yk-4,x+20,yk-4,`stroke="currentColor" ${r[2]}`)+`<text x="${x+26}" y="${yk}">${r[0]}</text>`;x+=r[1]+(nar?32:38)});
  o+=`<text x="0" y="14" style="font-weight:600">Gas temperature, °C</text>${ky}<text x="${R}" y="${H-4}" text-anchor="end">${v.dpi&&n>1?'Outlet pressure of each stage':'Pressure'}, ${pu}${n>1?'. The numbers in circles are the stages':''}</text>`;
@@ -1341,8 +1335,8 @@ $('rcopy').addEventListener('click',async()=>{if(!SPEC)return;const{head,body,fn
  try{if(self.ClipboardItem&&navigator.clipboard.write)await navigator.clipboard.write([new ClipboardItem({'text/html':new Blob([h],{type:'text/html'}),'text/plain':new Blob([t],{type:'text/plain'})})]);else await navigator.clipboard.writeText(t);rsay('Copied. Paste it into Word or Excel.')}catch{rsay('The browser blocked the copy. Select the table and copy it by hand.')}});
 $('rtex').addEventListener('click',async()=>{if(!last)return;const b=$('rtex');try{await navigator.clipboard.writeText(mainEq(last.v).map(s=>s.replace(/(\d)\.(?=\d)/g,'$1{,}')).join('\n'));b.textContent='Copied. In Word: Insert, Equation, LaTeX'}catch{b.textContent='Copy was blocked'}setTimeout(()=>b.textContent='Copy as LaTeX',4000)});
 // a graph as a PNG on white, always in the light colours, three times the screen size
-function pic(id){const s=$(id),W=+s.getAttribute('viewBox').split(' ')[2],H=+s.getAttribute('viewBox').split(' ')[3],C={ink:'#262f33',bg:'#fff',ground:'#fff',mint:'#dbeaef',line:'#d5d9db',edge:'#7c868a'};
- const src=`<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" style="color:#262f33"><style>text{font:13px Arial,sans-serif;fill:currentColor}</style><rect width="${W}" height="${H}" fill="#fff"/>${new XMLSerializer().serializeToString(s).replace(/^<svg[^>]*>|<\/svg>$/g,'')}</svg>`.replace(/var\(--(\w+)\)/g,(m,k)=>C[k]||'#262f33');
+function pic(id){const s=$(id),W=+s.getAttribute('viewBox').split(' ')[2],H=+s.getAttribute('viewBox').split(' ')[3],C={ink:'#1c1d1f',bg:'#fff',ground:'#fff',mint:'#fbe4db',line:'#dcdcd9',edge:'#7f8182',hot:'#d8441c',cold:'#2b7fab',ma:'#a9acae',mb:'#eceded',mc:'#b9bcbe',md:'#83878a',rim:'#5f6467',in:'#fafafa',ha:'#ff9576',hb:'#f3693f',hc:'#c9431b',ca:'#a3d2ea',cb:'#5aa8d0',cc:'#2b7fab',man:'#8d9092',onhot:'#1c1d1f'};
+ const src=`<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" style="color:#1c1d1f"><style>text{font:13px Arial,sans-serif;fill:currentColor}</style><rect width="${W}" height="${H}" fill="#fff"/>${new XMLSerializer().serializeToString(s).replace(/^<svg[^>]*>|<\/svg>$/g,'')}</svg>`.replace(/var\(--(\w+)\)/g,(m,k)=>C[k]||'#1c1d1f');
  return{src,W,H}}
 async function png({src,W,H}){const i=new Image();i.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(src);await i.decode();const c=document.createElement('canvas');c.width=W*3;c.height=H*3;c.getContext('2d').drawImage(i,0,0,W*3,H*3);return new Promise(r=>c.toBlob(r,'image/png'))}
 const saveF=async(name,blob)=>{const d=self.claude?.use?await claude.use('downloads'):null;if(d){await d.save({filename:name,data:blob});return}const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),5000)};
@@ -2195,7 +2189,7 @@ function udraw(){
  for(let i=1;i<=5;i++)o+=`<text x="${X(i)}" y="${b+18}" text-anchor="${i==5?'end':'middle'}">${['','10','100','1k','10k','100k'][i]}</text>`;
  for(let i=1;i<=4;i++)o+=`<text x="${l-6}" y="${Y(i)+4}" text-anchor="end">${['','10','100','1k','10k'][i]}</text>`;
  const nr=W<420;o+=`<text x="${X(1.55)}" y="${Y(.95)}">${nr?'Single stage':'Single stage, 3500 rpm'}</text>${nr?`<text x="${X(1.55)}" y="${Y(.95)+17}">3500 rpm</text>`:''}<text x="${X(3.42)}" y="${Y(1.9)}">Single stage</text><text x="${X(3.42)}" y="${Y(1.9)+17}">1750 rpm</text><text x="${X(x0)+5}" y="${Y(2.4)}">${nr?'Multi':'Multistage'}</text><text x="${X(1.6)}" y="${Y(2.68)}">High speed</text><text x="${X(x0)+5}" y="${Y(3.45)}">${nr?'Recip.':'Reciprocating'}</text><text x="${W-10}" y="${H-6}" text-anchor="end">Flow, m³/h</text><text x="${X(1.6)}" y="${Y(3.7)}">Total head, m</text>`;
- const q=Math.log10(d.Qh),h=Math.log10(d.H);if(q>=x0&&q<=5&&h>=.6&&h<=4)o+=`<circle cx="${X(q)}" cy="${Y(h)}" r="7" fill="var(--ink)" stroke="var(--bg)" stroke-width="2"/><text x="${X(q)+(q>4?-12:12)}" y="${Y(h)+5}" text-anchor="${q>4?'end':'start'}" font-weight="600" stroke="var(--bg)" stroke-width="4" paint-order="stroke" stroke-linejoin="round">This pump</text>`;
+ const q=Math.log10(d.Qh),h=Math.log10(d.H);if(q>=x0&&q<=5&&h>=.6&&h<=4)o+=`<circle cx="${X(q)}" cy="${Y(h)}" r="8" fill="var(--hot)" stroke="var(--bg)" stroke-width="2"/><text x="${X(q)+(q>4?-12:12)}" y="${Y(h)+5}" text-anchor="${q>4?'end':'start'}" font-weight="600" stroke="var(--bg)" stroke-width="4" paint-order="stroke" stroke-linejoin="round">This pump</text>`;
  else o+=`<text x="${W-10}" y="${H-24+0}" text-anchor="end"></text><text x="${X(1.6)}" y="${Y(3.7)+17}" font-weight="600">This pump is ${h<.6?'below':'off'} the chart</text>`;
  s.setAttribute('viewBox',`0 0 ${W} ${H}`);s.innerHTML=o}}
 }
@@ -2638,7 +2632,7 @@ m_{\text{heads}} = 2 \times ${f(d.hd.S*IN*IN,3)} \times ${f(d.hp[0]*IN,5)} \time
 }
 const bobs=new ResizeObserver(()=>bdraw());bobs.observe($('bpic'));bobs.observe($('bzone'));
 function bdraw(){
- if(!bl)return;const{d}=bl,c='stroke="currentColor"';if(d.hz)return bdrawh();
+ if(!bl)return;const{d}=bl,c='stroke="currentColor"';$('bpic').parentNode.classList.toggle('tall',!d.hz);if(d.hz)return bdrawh();
  {const s=$('bpic'),W=s.clientWidth,H=350;if(W){s.style.height=H+'px';
  const all=d.H+2*d.hd.OA,k=Math.min((H-34)/all,W*.36/d.D),w=d.D*k,x=W*.3-w/2,oa=d.hd.OA*k,y0=(H-20-all*k)/2+oa,y1=y0+d.H*k,yn=y0+d.hv*k,yl=y1-d.h*k,xr=x+w,no=Math.max(3,NOD[d.k]*k/2),lx=Math.min(xr+26,W*.56);
  const dim=(a,b,t)=>`<path d="M${xr+8} ${a}h8M${xr+8} ${b}h8M${xr+12} ${a}V${b}" ${c} fill="none"/><text x="${lx}" y="${(a+b)/2+4}">${t}</text>`;
@@ -2651,7 +2645,7 @@ function bdraw(){
  for(const q of[.01,.1,1,5])o+=`<path d="M${X(q)} ${b}V12" stroke="var(--line)"/><text x="${X(q)}" y="${b+17}" text-anchor="middle">${nc(q)}</text>`;
  o+=`<path d="M${Array.from({length:81},(_,i)=>{const q=.006*(5/.006)**(i/80);return X(q).toFixed(1)+' '+Y(KV(q)).toFixed(1)}).join('L')}" fill="none" ${c} stroke-width="3"/>`;
  const px=X(Math.min(5,Math.max(.006,d.X))),py=Y(d.K),r=px>W*.62;
- o+=`<circle cx="${px}" cy="${py}" r="8" fill="light-dark(#0a7a45,#7ff0b0)" stroke="var(--bg)" stroke-width="2"/><text x="${px+(r?-14:14)}" y="${py+(r?20:-10)}" text-anchor="${r?'end':'start'}" font-weight="600">Your drum</text><text x="${l}" y="${H-6}">Separation factor X</text><text x="${l+6}" y="24">K<tspan dy="3" font-size="10">v</tspan><tspan dy="-3">, ft/s</tspan></text>`;
+ o+=`<circle cx="${px}" cy="${py}" r="8" fill="var(--hot)" stroke="var(--bg)" stroke-width="2"/><text x="${px+(r?-14:14)}" y="${py+(r?20:-10)}" text-anchor="${r?'end':'start'}" font-weight="600">Your drum</text><text x="${l}" y="${H-6}">Separation factor X</text><text x="${l+6}" y="24">K<tspan dy="3" font-size="10">v</tspan><tspan dy="-3">, ft/s</tspan></text>`;
  s.setAttribute('viewBox',`0 0 ${W} ${H}`);s.innerHTML=o}}
 }
 function bdrawh(){ // the horizontal drum, and the least diameter against the holding time
@@ -2668,7 +2662,7 @@ function bdrawh(){ // the horizontal drum, and the least diameter against the ho
  for(let i=0;i<=4;i++)o+=`<text x="${X(tm*i/4)}" y="${b+17}" text-anchor="middle">${nc(tm*i/4)}</text>`;
  o+=`<path d="M${Array.from({length:81},(_,i)=>{const t=tm*i/80;return X(t).toFixed(1)+' '+Y(least(t)).toFixed(1)}).join('L')}" fill="none" ${c} stroke-width="3"/>`;
  const px=X(Math.min(v.bt,tm)),py=Y(d.D*IN),e=px>W*.6;
- o+=`<circle cx="${px}" cy="${py}" r="8" fill="light-dark(#0a7a45,#7ff0b0)" stroke="var(--bg)" stroke-width="2"/><text x="${px+(e?0:14)}" y="${py+24}" text-anchor="${e?'middle':'start'}" font-weight="600">Your drum</text><text x="${l}" y="${H-6}">Liquid holding time, min</text><text x="${l+6}" y="24">Inside diameter, m</text>`;
+ o+=`<circle cx="${px}" cy="${py}" r="8" fill="var(--hot)" stroke="var(--bg)" stroke-width="2"/><text x="${px+(e?0:14)}" y="${py+24}" text-anchor="${e?'middle':'start'}" font-weight="600">Your drum</text><text x="${l}" y="${H-6}">Liquid holding time, min</text><text x="${l+6}" y="24">Inside diameter, m</text>`;
  s.setAttribute('viewBox',`0 0 ${W} ${H}`);s.innerHTML=o}}
 }
 $('bsrc').innerHTML=[
@@ -3268,13 +3262,13 @@ f_t = \frac{1}{36}${rw(s.Ret<2100?`\\times \\frac{16}{${tn(f(s.Ret,0))}}`:`\\lef
 }
 const qobs=new ResizeObserver(()=>qdraw());qobs.observe($('qpic'));
 function qdraw(){
- if(!ql)return;const{d,v}=ql,s=$('qpic'),W=s.clientWidth,H=270;if(!W)return;s.setAttribute('viewBox',`0 0 ${W} ${H}`);
+ if(!ql)return;const{d,v}=ql,s=$('qpic'),W=s.clientWidth,H=320;if(!W)return;s.setAttribute('viewBox',`0 0 ${W} ${H}`);
  const l=38,r=8,t=26,b=40,Q=d.Q*3600,all=[d.T1-273.15,d.T2-273.15,v.qc,v.qd],sp=Math.max(...all)-Math.min(...all),st=[1,2,5,10,20,50,100].find(x=>sp/x<=6),lo=Math.floor((Math.min(...all)-.03*sp)/st)*st,hi=Math.ceil((Math.max(...all)+.03*sp)/st)*st,X=q=>l+q/Q*(W-l-r),Y=T=>t+(hi-T)/(hi-lo)*(H-t-b);
  let o='',q=0;for(let T=lo;T<=hi+1e-9;T+=st)o+=`<path d="M${l} ${Y(T)}H${W-r}" stroke="currentColor" opacity=".25"/><text x="${l-8}" y="${Y(T)+4}" text-anchor="end">${g(T)}</text>`;
  let c0=0,c1=0,pt=[];d.zs.forEach(z=>{pt.push([q,z.a]);if(z.cond&&!c1)c0=q;q+=z.q;if(z.cond)c1=q;pt.push([q,z.b])});
  o+=`<rect x="${X(c0)}" y="${t}" width="${X(c1)-X(c0)}" height="${H-t-b}" fill="currentColor" opacity=".08"/>`;
  const line=a=>a.map((p,i)=>(i?'L':'M')+X(p[0])+' '+Y(p[1])).join(''),vp=pt.map(p=>[p[0],p[1]-273.15]),mid=(c0+c1)/2,ym=vp.findLast(p=>p[0]<=mid)[1],wm=v.qd-(v.qd-v.qc)*.5;
- o+=`<path d="${line(vp)}" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="${line([[0,v.qd],[Q,v.qc]])}" fill="none" stroke="currentColor" stroke-width="2.5" stroke-dasharray="7 5"/>`;
+ o+=`<path d="${line(vp)}" fill="none" stroke="var(--hot)" stroke-width="4" stroke-linejoin="round"/><path d="${line([[0,v.qd],[Q,v.qc]])}" fill="none" stroke="var(--cold)" stroke-width="3" stroke-dasharray="8 5"/>`;
  o+=`${(d.Td-(d.all?d.Tb:d.T2))/(hi-lo)>.12?`<text x="${X(c1)-8}" y="${t+17}" text-anchor="end">`:`<text x="${X(mid)}" y="${Y(ym)+20}" text-anchor="middle">`}Vapour, condensing in the shaded part</text><text x="${X(Q/2)}" y="${Y(wm)-12}" text-anchor="middle">Cooling water</text><text x="0" y="13">°C</text><text x="${l}" y="${H-b+18}">0%</text><text x="${W-r}" y="${H-b+18}" text-anchor="end">100%</text><text x="${(l+W-r)/2}" y="${H-b+18}" text-anchor="middle">Heat removed</text>`;s.innerHTML=o;s.style.height=H+'px';
 }
 $('qsrc').innerHTML=[
@@ -3788,7 +3782,7 @@ Q_R = V'\,\lambda_{\text{bottom}} = \frac{${s4(c.Vb)} \times ${f(c.lb,0)}}{3600}
 }
 const jobs=new ResizeObserver(()=>jdraw());['jpic','jgr','jprof','jxy','jtx'].forEach(i=>jobs.observe($(i)));
 function jdraw(){
- if(!jl)return;const{v,c,k,Ts}=jl,E='stroke="currentColor"',G='light-dark(#0a7a45,#7ff0b0)';
+ if(!jl)return;const{v,c,k,Ts}=jl,E='stroke="currentColor"',G='var(--hot)';
  {const s=$('jpic'),W=s.clientWidth,H=390;if(W){s.style.height=H+'px';s.setAttribute('viewBox',`0 0 ${W} ${H}`);
  const nr=W<520,w=Math.min(64,W*.15),x=nr?52:W*.3-w/2,xr=x+w,y0=58,y1=H-62,n=c.Na,Y=i=>y0+16+(y1-y0-40)*(n<2?0:i/(n-1)),st=Math.max(1,Math.ceil(n/45)),yf=Y(c.Nr-.5),kx=nr?xr+30:Math.min(xr+58,W*.62),tx=(y,a,e,d=16)=>nr&&e?`<text x="${kx+22}" y="${y}">${a}</text><text x="${kx+22}" y="${y+d}">${e}</text>`:`<text x="${kx+(nr?22:38)}" y="${y}">${e?a+', '+e:a}</text>`,T=t=>f(t-273.15,0)+' °C';
  let o=`<path d="M${x} ${y0}C${x} ${y0-22} ${xr} ${y0-22} ${xr} ${y0}V${y1}C${xr} ${y1+22} ${x} ${y1+22} ${x} ${y1}Z" fill="var(--bg)" ${E} stroke-width="2.5"/><path d="M${x+1.3} ${y1-8}H${xr-1.3}V${y1}C${xr-1.3} ${y1+20.5} ${x+1.3} ${y1+20.5} ${x+1.3} ${y1}Z" fill="color-mix(in srgb,currentColor 24%,transparent)"/>`;
@@ -4594,7 +4588,7 @@ function hdraw(){
  zs.forEach(y=>{P.push([q,y.a-K0]);U.push([q,y.ta-K0]);if(['two','boil','pool'].includes(y.ph))sh.push([q,q+y.q]);q+=y.q;P.push([q,y.b-K0]);U.push([q,y.tb-K0])});
  if(sh.length)o+=`<rect x="${X(sh[0][0])}" y="${t}" width="${X(sh.at(-1)[1])-X(sh[0][0])}" height="${H-t-b}" fill="currentColor" opacity=".08"/>`;
  const ln=a=>a.map((p,i)=>(i?'L':'M')+X(p[0])+' '+Y(p[1])).join(''),at=(a,x)=>{for(let i=0;i<a.length-1;i++)if(x<=a[i+1][0]+1e-9&&a[i+1][0]>a[i][0])return a[i][1]+(a[i+1][1]-a[i][1])*(x-a[i][0])/(a[i+1][0]-a[i][0]);return a.at(-1)[1]},yp=Y(at(P,Qt*.35)),yu=Y(at(U,Qt*.35)),dn=y=>Math.min(H-b-6,Math.max(t+14,y)),pt=cool?-10:20,ut2=cool?20:-10;
- o+=`<path d="${ln(P)}" fill="none" ${c} stroke-width="3.5" stroke-linejoin="round"/><path d="${ln(U)}" fill="none" ${c} stroke-width="2.5" stroke-dasharray="7 5"/><text x="${X(Qt*.35)}" y="${dn(yp+pt)}" text-anchor="middle">Process${sh.length?`, ${cool?'condensing':'boiling'} in the shaded part`:''}</text><text x="${X(Qt*.35)}" y="${dn(yu+ut2)}" text-anchor="middle">${cap1(u.n)}</text><text x="0" y="13">°C</text><text x="${l}" y="${H-b+18}">0%</text><text x="${w-r}" y="${H-b+18}" text-anchor="end">100%</text><text x="${(l+w-r)/2}" y="${H-b+18}" text-anchor="middle">Heat that has passed, from the hot end</text>`;
+ o+=`<path d="${ln(P)}" fill="none" stroke="var(--hot)" stroke-width="4" stroke-linejoin="round"/><path d="${ln(U)}" fill="none" stroke="var(--cold)" stroke-width="3" stroke-dasharray="8 5"/><text x="${X(Qt*.35)}" y="${dn(yp+pt)}" text-anchor="middle">Process${sh.length?`, ${cool?'condensing':'boiling'} in the shaded part`:''}</text><text x="${X(Qt*.35)}" y="${dn(yu+ut2)}" text-anchor="middle">${cap1(u.n)}</text><text x="0" y="13">°C</text><text x="${l}" y="${H-b+18}">0%</text><text x="${w-r}" y="${H-b+18}" text-anchor="end">100%</text><text x="${(l+w-r)/2}" y="${H-b+18}" text-anchor="middle">Heat that has passed, from the hot end</text>`;
  G.setAttribute('viewBox',`0 0 ${w} ${H}`);G.innerHTML=o;G.style.height=H+'px';
 }
 // ---- solved examples ----
