@@ -131,8 +131,8 @@ return{book,page,P,L}})();
 // parts that several pages share
 XLS.U=(()=>{const K=()=>XLS.K,q=n=>{const e=document.getElementById(n);return e?[...e.children]:[]},U={
  // what the page itself says about the run: checks that the file does not calculate, and the notes
- said(B,p,mine){for(const t of document.querySelectorAll('#'+p+'checks tr')){const n=t.cells[0].firstChild.textContent;if(mine.includes(n))continue;const s=t.cells[2].textContent;B.check(n,t.cells[1].querySelector('b')?.textContent||'',(t.cells[1].querySelector('small')?.textContent||'')+' (as on the page, does not follow your changes)',s=='Pass'?'TRUE':s=='Fail'?'FALSE':null)}
-  for(const l of q(p=='c'?'msg':p+'msg'))B.note(l.textContent)},
+ said(B,p,mine){for(const t of document.querySelectorAll('#'+(XLS.pre||'')+p+'checks tr')){const n=t.cells[0].firstChild.textContent;if(mine.includes(n))continue;const s=t.cells[2].textContent;B.check(n,t.cells[1].querySelector('b')?.textContent||'',(t.cells[1].querySelector('small')?.textContent||'')+' (as on the page, does not follow your changes)',s=='Pass'?'TRUE':s=='Fail'?'FALSE':null)}
+  for(const l of q(p=='c'?'msg':(XLS.pre||'')+p+'msg'))B.note(l.textContent)},
  pvc:r=>r[12]?r[12].length<7?[...r[12].slice(0,3),null,null]:r[12].slice(0,5):[null,null,null,null,null],
  pv:(r,T,t,i)=>!r[12]?null:r[12].length<7?`10^([${t}.A#${i}]-[${t}.B#${i}]/(${T}-273.15+[${t}.C#${i}]))/750.0617`:`10^([${t}.A#${i}]+[${t}.B#${i}]/${T}+[${t}.C#${i}]*LOG10(${T})+[${t}.D#${i}]*${T}+[${t}.E#${i}]*${T}^2)/750.0617`,
  pvtab(B,id,rs,o={}){B.table(id,{sheet:'Constants',title:'Vapour pressure, mmHg (Yaws)',w:26,cols:[['n','Component'],...'ABCDE'.split('').map(c=>[c,c]),['f','Equation',,,,62]],rows:rs.map(r=>[r[0],...U.pvc(r),!r[12]?'none in Yaws':r[12].length<7?'log P = A − B/(t + C), t in °C':'log P = A + B/T + C log T + D T + E T²']),about:'Constants of the compounds',sub:'From the component bank of the site. The equation that uses them stands beside each line.',...o})},
@@ -567,7 +567,7 @@ XLS.P.h=({ty,pl,s,v,d,NZ,own,type})=>{const U=XLS.U,K=XLS.K,I=v.I,z=s.z,S=d.s,u=
  if(u.k=='dow')B.table('dt',{title:'Dowtherm A, liquid (Dow data sheet)',num:1,w:10,cols:[['t','°C'],['r','ρ, kg/m³'],['u','μ, cP'],['cp','c_p, kJ/(kg·K)'],['k','k, W/(m·K)']],rows:K.DOWT.map(r=>r.slice(0,5))});
  const nd=K.DOWT.length,dow=(c,T,log)=>{const t=`MIN(400,MAX(15,${T}-273.15))`,m=`MIN(${nd-1},MATCH(${t},[dt.t],1))`,x=k=>`INDEX([dt.${c}],${m}${k})`,w=`(${t}-INDEX([dt.t],${m}))/(INDEX([dt.t],${m}+1)-INDEX([dt.t],${m}))`;return log?`${x('')}*(${x('+1')}/${x('')})^(${w})`:`${x('')}+(${x('+1')}-${x('')})*${w}`},wmu=T=>`10^(-10.2158+1792.5/${T}+0.01773*${T}-0.000012631*${T}^2)`,umu=(T,i)=>str?`[ls2.u#${i}]`:u.k=='dow'?dow('u',T,1):wmu(T);
  // ---- steps
- B.sec('1. Inputs');B.inp('P','P','Pressure of the process stream',v.P,'bar abs');B.inp('t1','T_1','Process stream in',+(v.T1-273.15).toFixed(6),'°C');B.inp('t2','T_2','Process stream out',+(v.T2-273.15).toFixed(6),'°C');if(two&&pure)B.inp('sh','','Share that changes phase',v.sh,'','Your input. Counts only when the inlet or the outlet is at the boiling point','0%');
+ B.sec('1. Inputs');B.inp('P','P','Pressure of the process stream',v.P,'bar abs');B.inp('t1','T_1','Process stream in',+(v.T1-273.15).toFixed(XLS.pre?10:6),'°C');B.inp('t2','T_2','Process stream out',+(v.T2-273.15).toFixed(XLS.pre?10:6),'°C');if(two&&pure)B.inp('sh','','Share that changes phase',v.sh,'','Your input. Counts only when the inlet or the outlet is at the boiling point','0%');
  if(stm)B.inp('ts','t_s','Steam temperature',+(v.Ts-273.15).toFixed(6),'°C');else{const flow=str&&v.hom=='flow',[a,b]=cool?[u.tc,u.th]:[u.th,u.tc];B.inp('ti','t_1',un+' in',+(a-273.15).toFixed(6),'°C');B.inp('to','t_2',un+' out',flow?b-273.15:+(b-273.15).toFixed(6),'°C',flow?'Found by the page from the flow that you entered':'Your input',flow?'0.00':'General')}if(str)B.inp('P2','','Pressure of the other stream',v.P2,'bar abs');
  B.inp('nc','','Exchangers side by side',z.np,'',v.np=='auto'?'Chosen by the page':'Your choice');
  if(dp){B.inp('D2','D_2','Inside diameter of the outer pipe',s.D2,'in',`Pair ${z.pp} in, ${ch.toLowerCase()}`);B.inp('D1','D_1','Outside diameter of the inner pipe',s.D1,'in','Kern, Table 11');B.inp('Dp','D','Inside diameter of the inner pipe',s.D,'in','Kern, Table 11');B.inp('ap','a','Outside surface of the inner pipe',s.a,'ft²/ft','Kern, Table 11');B.inp('hl','','Length of a leg',z.h,'ft',ch);B.inp('Nh','','Hairpins',z.N,'',ch)}
@@ -757,3 +757,7 @@ XLS.P.j=({v,c,mat})=>{const U=XLS.U,K=XLS.K,n=c.L.length,V=c.ves,lk=c.lk,hk=c.hk
  // traces are left out: the page stops its own steps at 1e-10 of the feed
  rng.forEach(i=>{if(c.d[i]>1e-3*c.n[i])B.same('s.dm#'+i,c.d[i]*c.L[i][2]);if(c.b[i]>1e-3*c.n[i]&&c.xB[i]>1e-5)B.same('s.xB#'+i,c.xB[i])});
  return B};
+
+// the condenser and the reboiler of the column: the same files as on their own pages, with the checks and the notes of the column page
+for(const p of['q','h'])XLS.P['x'+p]=d=>{XLS.pre='x';try{return XLS.P[p](d)}finally{XLS.pre=''}};
+XLS.P.wh=d=>{XLS.pre='w';try{return XLS.P.h(d)}finally{XLS.pre=''}}; // the reboiler page
